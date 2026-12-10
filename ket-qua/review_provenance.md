@@ -31,6 +31,22 @@ Hộp nguồn 4440 tại 47.2 m có yaw 197 độ và bị che nhiều; chưa đ
 
 Audit MH ở L3/4468/E8 được đối chiếu r0 p2 và sửa nguồn T thành PL; [audit_corrections.csv](audit_corrections.csv) lưu thay đổi này. Không thay đổi nội dung sửa hình học của MH.
 
-## Phần còn lại
+## Trạng thái tại thời điểm chốt vòng 1
 
 Đã bổ sung kiểm K2 L4 hỗ trợ vai BD theo yêu cầu NA, lưu task48 và xuất snapshot mới; chi tiết trong [báo cáo K2](review_r1_L4_K2_BD.md). Không coi đây là xác nhận Duy trực tiếp kiểm hoặc task trên máy MH đã sửa. Bốn E5 cuối vòng còn chờ phân xử. Coach chưa duyệt CR; cr_form.csv hiện có 5 đề xuất chờ duyệt. Theo yêu cầu NA, chưa đưa guideline_v1.md vào hồ sơ chính thức. Chưa thực hiện Vòng2, QC5 hoặc kết luận đủ bài cuối buổi.
+
+## Cập nhật vòng 2 — ngày 11/12/2026
+
+Sau mốc vòng 1 ở trên, NA đã thông báo Labcoach xác nhận CR-01..05. Trạng thái hiện tại trong cr_form.csv/guideline_v1.md là đã duyệt theo nguồn xác nhận của NA; không có tài liệu/chữ ký trực tiếp của Coach kèm theo. Không đọc đoạn lịch sử vòng 1 như trạng thái phê duyệt hiện tại.
+
+| Snapshot | Đầu vào | Nơi lưu | Kết quả |
+| --- | --- | --- | --- |
+| r2_L1_T.csv | r1_L1_K2.csv,101 hộp | Task47/job47 local NA | 101 hộp, chỉ sửa11 occluded; giữ ID và hình học. |
+| r2_L3_K1.csv | r2_L3_T.csv,68 hộp, ID task35 DC | Task54 local NA | Đồng bộ2 hộp mới của tác giả trước kiểm; snapshot68 hộp giữ lớp/hình học/occluded củaT; ánh xạ id_maps/r2_L3_K1.csv. Audit K1 chỉ có tiêu đề vì chưa có lỗi mới chắc chắn. |
+| r2_L4_K1.csv | r2_L4_T.csv,60 hộp của MH | Task48/job48 local NA, hỗ trợ vaiBD | Đồng bộ yaw4228 của tác giả trước kiểm; không sửa nhãn trong K1, ghi4 E5 còn chờ. |
+| r2_L4_K2.csv | r2_L4_K1.csv,60 hộp | Task48/job48 local NA | 60 hộp, không sửa nhãn; cùng4 E5 còn chờ và1 cờ nền chưa phân xử. |
+| r2_L2_T.csv | r1_L2_K2.csv,127 hộp | Task55/job55 local NA, hỗ trợ vaiBD | Bản sao riêng,32 occluded đã sửa; giữ lớp/hình học; id_maps/r2_L2_T.csv nối cả ID nguồn DC-moi-1 với ID server thật. |
+
+L4 K1/BD và K2/NA được hỗ trợ trong cùng phiên, không coi là hai lượt kiểm độc lập của hai người. K2 L1 để BD tự thực hiện khi có K1 DC theo yêu cầu mới nhất của NA. Không sửa task trên máy DC/MH/BD hoặc tạo bản K2 còn thiếu bằng đổi tên tệp. Bốn E5 và các ca LOW_VISIBILITY chưa tự đóng khi guideline được duyệt.
+
+Phần NA chuẩn bị cho bước cuối: member_report_v1.md, na_report_evidence.json, qc_notes_NA.md và handoff_NA_to_MH.md. Chưa khóa đủ4 K2 để QC5, chưa có số Gold và chưa có kết luận Release. NA đã thông báo nộp bài trên LMS; đây là ghi nhận lời NA, chưa kiểm tra biên nhận hoặc xác nhận bản cập nhật sau đó đã được chấm.

@@ -1,0 +1,129 @@
+{
+  "base_commit": "8570928b22b7f04d5d7884e814d3831ce09abea4",
+  "snapshot_stats": {
+    "r1_L1_T.csv": {
+      "total": 94,
+      "within_50m": 94,
+      "frames": 6
+    },
+    "r1_L2_T.csv": {
+      "total": 130,
+      "within_50m": 130,
+      "frames": 6
+    },
+    "r1_L3_T.csv": {
+      "total": 65,
+      "within_50m": 64,
+      "frames": 6
+    },
+    "r1_L4_T.csv": {
+      "total": 60,
+      "within_50m": 58,
+      "frames": 6
+    },
+    "r1_L1_K2.csv": {
+      "total": 101,
+      "within_50m": 101,
+      "frames": 6
+    },
+    "r2_L1_T.csv": {
+      "total": 101,
+      "within_50m": 101,
+      "frames": 6
+    },
+    "r2_L2_T.csv": {
+      "total": 127,
+      "within_50m": 127,
+      "frames": 6
+    },
+    "r2_L3_T.csv": {
+      "total": 68,
+      "within_50m": 67,
+      "frames": 6
+    },
+    "r2_L3_K1.csv": {
+      "total": 68,
+      "within_50m": 67,
+      "frames": 6
+    },
+    "r2_L4_T.csv": {
+      "total": 60,
+      "within_50m": 58,
+      "frames": 6
+    },
+    "r2_L4_K1.csv": {
+      "total": 60,
+      "within_50m": 58,
+      "frames": 6
+    },
+    "r2_L4_K2.csv": {
+      "total": 60,
+      "within_50m": 58,
+      "frames": 6
+    }
+  },
+  "r1_source_T_errors": {
+    "NA": 7,
+    "BD": 2,
+    "DC": 4,
+    "MH": 3
+  },
+  "NA_author_occluded_edits": [
+    "4092",
+    "4169",
+    "4103",
+    "4109",
+    "4112",
+    "4117",
+    "4126",
+    "4132",
+    "4137",
+    "4146",
+    "4155"
+  ],
+  "NA_round2_audits": {
+    "ket-qua/audit_r2_L3_K1_NA.csv": {
+      "rows": 0,
+      "fixed": 0
+    },
+    "ket-qua/audit_r2_L4_K2_NA.csv": {
+      "rows": 4,
+      "fixed": 0
+    }
+  },
+  "missing_round2_snapshots": [
+    "r2_L1_K1.csv",
+    "r2_L1_K2.csv",
+    "r2_L2_K1.csv",
+    "r2_L2_K2.csv",
+    "r2_L3_K2.csv"
+  ],
+  "round2_author_error_rate": null,
+  "round2_goal_achievement": null,
+  "coach_hard_frames_provided": false,
+  "gold_scores_provided": false,
+  "lms_submission": "NA reported already submitted; no LMS receipt inspected",
+  "sha256": {
+    "ket-qua/snapshots/r1_L1_T.csv": "46d90bae01eed9c69ff4f86532dd65286d4b19377ee8ac3cee1610e674b7708a",
+    "ket-qua/snapshots/r1_L2_T.csv": "f136ecb8e97c01c211622214cab97238a7f2e20c9000c4cfe7a6eed37670a2cd",
+    "ket-qua/snapshots/r1_L3_T.csv": "f426871b711660d06decfab64a37166f4e3d0d4f3900e34f35684f3acddd2952",
+    "ket-qua/snapshots/r1_L4_T.csv": "e61d9f78ad088ce263d25a85ee7b36286c7f91a563af218718bc669019f6466c",
+    "ket-qua/snapshots/r1_L1_K2.csv": "7eea511f37014b060d1f152bd471760a318b01b7c98b3ceac0e75b6e8492fd15",
+    "ket-qua/snapshots/r2_L1_T.csv": "3158c198324088764e45a7d6e35f15c934204f87f71cb06f823dc026f1cdbf74",
+    "ket-qua/snapshots/r2_L2_T.csv": "05a98661dffe855c623960604ff11795d07d0a528c82d4f766f0425e28720b40",
+    "ket-qua/snapshots/r2_L3_T.csv": "257e71747f74a35ccb5da289ea586d7b828a75e129cd60638995b4591640b04a",
+    "ket-qua/snapshots/r2_L3_K1.csv": "f0c795bce3b0b0975a2ad02efd2477215736c131ec7a5741b7349988c94b5283",
+    "ket-qua/snapshots/r2_L4_T.csv": "9ef4275acf06bef2bffe4a662fce8754e83eac973c2d64b11151cb77b4a8a50a",
+    "ket-qua/snapshots/r2_L4_K1.csv": "bd086cce8abd168c4a288864588b294aef514e67c9227d9b6a282a3982919743",
+    "ket-qua/snapshots/r2_L4_K2.csv": "bd086cce8abd168c4a288864588b294aef514e67c9227d9b6a282a3982919743",
+    "ket-qua/guideline_v1.md": "f309ae95fe72c28f4d7d0d23e88a869fa96bfb3f1cdad13e0875024cda2369b0",
+    "ket-qua/cr_form.csv": "454447eda7b7fa12fff351f05394487334a1e58fc65482cb410bf2c6c3c9e75b",
+    "ket-qua/audit_report_r1.json": "b4210a3d508438e5161f0f17a15c4eaa7c1ed59bb869d14590304024bb991d00",
+    "ket-qua/member_report_v0.md": "46124a4a310f203ff7b3854125674ed1802362f1c364ec1844dac56d096f4626",
+    "ket-qua/gate_r2_L1_T_NA.csv": "065016ac20f5d1265a21a26b6e9c7d88e1ae50ea1403fce2ae125e22171a0a13",
+    "ket-qua/gate_r2_L3_K1_NA.csv": "68fd3350ca8e7de56865f6fd02fcf93795d6a2c58ecc0edbd4c5ddcc8db5d58f",
+    "ket-qua/gate_r2_L4_K2_NA.csv": "11da26966a243b3ea679f6d7a3f428f78d2bab42c127d9b1bf2b1b65e870e5a9",
+    "ket-qua/audit_r2_L3_K1_NA.csv": "2775ff6c687fb680cbb1cf961c8d8522b51926d423846c2d2d671f90d5de16d9",
+    "ket-qua/audit_r2_L4_K2_NA.csv": "a266dc7ec3eb97210dfdb03b7077b9725157053c267c4c40c67968ba839749be"
+  }
+}
