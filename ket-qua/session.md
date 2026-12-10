@@ -1,0 +1,30 @@
+# Phiên chuẩn bị Day 24
+
+- Lớp: K5-L2. Mã nhóm Coach: chưa được cung cấp.
+- Theo yêu cầu của Hoàng Nhật Anh: nhóm tự chọn frame và chỉ dùng `sequence_04`.
+- Nguồn: `Data-VF.zip`, 602346287 byte. SHA256: `d480cecea787435bc5abd904ae653447d811ff64b68bd637f72555d52410ca6f`.
+- Dữ liệu local: `data/Data-VF/`. ZIP giải nén thành công bằng 7-Zip; 300 BIN đã kiểm cấu trúc 4 float32/điểm và giá trị hữu hạn. Mỗi sequence có 60 BIN và 7 × 60 ảnh camera.
+- Chọn 24/60 frame của sequence 04 theo chỉ số `round(i * 59 / 23)`, với `i = 0..23`, chia mỗi 6 mã liên tiếp thành L1–L4. Chỉ số frame tính từ 0 trên danh sách BIN sắp theo tên, khớp công cụ Day 24.
+- Cách chọn này xác định, không dùng số ngẫu nhiên. SEED Coach: chưa được cấp; không ghi một số tự chọn thành SEED Coach. Seed lấy mẫu QC5 sẽ ghi khi chốt kế hoạch QC.
+- Danh sách theo thứ tự: `frame_lists/frames_all.txt`; SHA256 chuẩn hóa mỗi mã một dòng, LF cuối tệp: `a6e1ba9779a245dc8120422f52a25df4116b89438c096131fbfb8e11cb0d445e`.
+- Lịch vòng 1: `schedule.csv`; vòng 2: `schedule_r2.csv`. Hai vòng giữ nguyên tác giả/frame và đổi chỗ K1/K2.
+- NA: Hoàng Nhật Anh, 2A202603183 — tác giả L1; phụ trách guideline và mã lỗi.
+- BD: Nguyễn Bá Duy, 2A202603192 — tác giả L2; phụ trách script.
+- DC: Nguyễn Đức Cường, 2A202603040 — tác giả L3; gom audit và snapshot.
+- MH: Phạm Mạnh Hùng, 2A202603240 — tác giả L4; phụ trách QC5.
+- Tiền tố task mặc định `DAY24-SEQ04` là tên kỹ thuật, chưa phải mã nhóm do Coach cấp.
+
+## Trạng thái
+
+Đã chuẩn bị danh sách và lịch, chưa xác nhận đã gán nhãn, kiểm chéo hoặc nghiệm thu. Chưa có task ID của phiên này. Mỗi tác giả tạo task phần mình trên CVAT local của mình; K1/K2 đến máy tác giả để kiểm.
+
+Frame bẫy do Coach chỉ định: chưa có thông tin. Chưa xác nhận độ phủ lớp và số cuboid trong 50 m đáp ứng hạn ngạch QC5; phải kiểm sau khi có nhãn. Các phần việc nằm trong cùng một sequence, không xem chúng là các cảnh độc lập.
+
+## Kiểm tra chuẩn bị
+
+- Dry-run của `scripts/upload_cvat.py` đạt cho cả L1–L4. Mỗi gói có 6 PCD và 42 ảnh; CRC ZIP đạt.
+- Đã kiểm 168 ảnh camera được chọn. XYZ của toàn bộ 24 PCD khớp chính xác BIN nguồn, tổng 1465532 điểm. Đây là kiểm tra chuyển đổi dữ liệu, không phải độ chính xác annotation.
+- 7 kiểm thử uploader đạt, gồm giữ nguyên XYZ, liên kết ảnh, từ chối dữ liệu lỗi và không sửa annotation của task đã có.
+- CVAT tại `http://localhost:8080` chưa phản hồi ở lần kiểm tra chuẩn bị; chưa kiểm upload thực tế hoặc giao diện. Task mới do script tạo sẽ trống nhãn; PointPillars và snapshot r0 là bước tiếp theo.
+
+Xem hướng dẫn upload và bảng phân công tại `ngay-24/sequence04.md`.

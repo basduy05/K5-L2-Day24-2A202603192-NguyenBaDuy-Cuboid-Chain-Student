@@ -2,6 +2,8 @@
 
 Tài liệu này là kế hoạch chi tiết cho buổi thực hành **Day 24 · Dây chuyền cuboid (240 phút)**, bám sát `README.md`, `TEAM.md`, `ngay-24/lab-24.md`, `CHECKPOINTS.md`, `RULES.md`, `SUBMISSION.md` và `RUBRIC.md`.
 
+**Dữ liệu đã chọn theo yêu cầu Nhật Anh:** chỉ dùng `sequence_04`, 24 frame chia L1–L4, mỗi phần 6 frame. Xem [bảng phân công và lệnh upload local](ngay-24/sequence04.md). Lịch hai vòng đã tạo trong `ket-qua/schedule.csv` và `ket-qua/schedule_r2.csv`; frame list nằm trong `ket-qua/frame_lists/`. Đây là phần chuẩn bị, chưa xác nhận đã có task hoặc nhãn.
+
 ---
 
 ## 1. Danh sách thành viên, mã vai & phân công trách nhiệm
@@ -57,13 +59,13 @@ Cả 4 máy cùng thực hiện song song:
 ### Chặng 1: T1–T2 · Chia vai, Guideline v0 & Pre-label (`14:00 – 14:45`)
 
 - **14:00 – 14:10 · Chốt danh sách frame & lịch (`DC` chủ trì):**
-  1. Nhận **24 mã frame** (`sSSfII`, 6 frame × 4 người) từ Coach, lưu đúng thứ tự vào `local/frames.txt`.
+  1. Dùng **24 mã frame của `sequence_04`** đã chọn theo yêu cầu Nhật Anh trong `ket-qua/frame_lists/frames_all.txt` (6 frame × 4 người). Giữ đúng thứ tự L1–L4; danh sách riêng từng người nằm trong cùng thư mục. Nhóm tự chọn frame, chưa có frame bẫy do Coach chỉ định.
   2. Chạy lệnh tạo lịch vòng 1:
      ```powershell
-     python scripts/session.py local/frames.txt NA BD DC MH --out ket-qua/schedule.csv
+     python scripts/session.py ket-qua/frame_lists/frames_all.txt NA BD DC MH --out ket-qua/schedule.csv
      ```
-  3. Ghi dòng `SHA256 danh sách frame`, mã nhóm và `SEED` vào `ket-qua/session.md`.
-  4. Điền mã nhóm vào `TEAM.md` và đồng bộ sang `ket-qua/TEAM.md`.
+  3. `ket-qua/session.md` đã ghi SHA256 và cách chọn dàn đều `round(i * 59 / 23)`, không dùng số ngẫu nhiên. SEED và mã nhóm của Coach chưa được cấp; chỉ cập nhật khi có thông tin thật. Seed lấy mẫu QC5 ghi riêng khi chốt kế hoạch lấy mẫu.
+  4. Khi có mã nhóm, điền vào `TEAM.md` và đồng bộ sang `ket-qua/TEAM.md`.
 
 - **14:10 – 14:35 · Viết Guideline v0 (`NA` chủ trì, `MH` góp ý):**
   - Tạo `ket-qua/guideline_v0.md` dài **tối đa 1 trang** (yêu cầu Rubric để đạt trọn 10 điểm).
@@ -73,13 +75,14 @@ Cả 4 máy cùng thực hiện song song:
     - `R3`: Kích thước dài/rộng/cao ôm sát điểm LiDAR và phần thân suy luận từ camera (sai số từng chiều ≤ 15%).
     - `R4`: Số điểm LiDAR tối thiểu trong hộp theo từng lớp.
     - `R5`: Quy tắc gắn nhãn vật bị che khuất (`occluded`) và phạm vi kiểm soát trong 50 m.
-  - Thống nhất bảng mã lỗi (`E1–E7`), mức (`nhe`/`nang`) và quy ước cột `nguon_loi` để cả nhóm ghi audit đồng nhất.
+  - Thống nhất bảng mã lỗi **E1–E8**, mức **`nang`/`chinh`/`nhe`** và quy ước cột `nguon_loi` (`T`/`K1`/`PL`) để cả nhóm ghi audit đồng nhất. Bảng mã lỗi định nghĩa E2 khi đáy lệch > 0,30 m; mốc 0,20 m ở trên là mục tiêu chặt hơn, đồng thời rubric Gold chấm sai số đáy trung bình ≤ 0,20 m.
 
 - **14:10 – 14:45 · Tạo task CVAT 3D, nạp Pre-label & xuất `r0` (cả 4 người làm trên máy của mình cho `L1–L4`):**
-  1. Lấy đúng 6 mã frame ở cột `frames` của mình trong `ket-qua/schedule.csv`, lưu vào `frames_L<n>.txt` bên repo Day 14.
-  2. Nếu Coach chưa tạo sẵn task, tạo task CVAT 3D từ repo Day 14 (thay `L1` bằng `L2/L3/L4` tương ứng):
+  1. Dùng file `ket-qua/frame_lists/frames_L<n>.txt` của mình, khớp cột `frames` trong `ket-qua/schedule.csv`. Khi chạy PointPillars bên repo Day 14, dùng chính danh sách này (chép sang hoặc truyền đường dẫn đầy đủ).
+  2. Nếu chưa có task, dùng script trong repo này để kiểm và tạo task CVAT 3D. Mỗi tác giả chạy trên máy của mình, thay `L1` bằng phần việc tương ứng. Script tạo một job, đủ 6 point cloud và 42 ảnh camera, giữ nguyên task/annotation đã có nếu chạy lại với cùng tên:
      ```powershell
-     python scripts/vf_cvat.py prelabel --student DAY24-NHOMXX-L1 --task A --data "DUONG_DAN_DATA_VF" --frames frames_L1.txt --host http://localhost:8080 --user TEN_DANG_NHAP
+     python scripts/upload_cvat.py --part L1 --dry-run
+     python scripts/upload_cvat.py --part L1 --user TEN_DANG_NHAP
      ```
   3. Chạy PointPillars bên repo Day 14 để tạo `local/pp_L<n>.json`, chép sang `local/` của repo Day 24, nạp vào task trống và xuất snapshot gốc `r0`:
      ```powershell
@@ -145,11 +148,11 @@ Chia 2 nhánh làm song song trong 60 phút:
   1. Lập `ket-qua/member_report_v0.md` từ `audit_report_r1.json`:
      - Chỉ ra điểm yếu có số liệu cụ thể của từng mã vai (`NA`, `BD`, `DC`, `MH`).
      - **Chốt trước vòng 2 cho từng người:** 1 chỉ số + 1 mục tiêu cải thiện **khác số vòng 1** (cùng định nghĩa, đơn vị, cơ sở so sánh, ví dụ số lỗi/10 hộp) + hành động đo được. Đây là căn cứ tính **7 điểm cải thiện** của Rubric.
-  2. Điền đề xuất đổi quy tắc vào `ket-qua/cr_form.csv` (theo mẫu `templates/cr_form.csv`) và duyệt chính thức.
+   2. `NA` gửi **≥ 3 đề xuất đổi quy tắc** vào `ket-qua/cr_form.csv` (theo mẫu `templates/cr_form.csv`), có số liệu và frame/hộp làm bằng chứng. Coach duyệt ≥ 1 đề xuất; chỉ áp dụng những đề xuất đã duyệt.
   3. `NA` hoàn thiện `ket-qua/guideline_v1.md` kèm **Changelog ghi rõ `de_xuat_id` đã duyệt** cho từng thay đổi.
   4. `DC` tạo lịch vòng 2:
      ```powershell
-     python scripts/session.py local/frames.txt NA BD DC MH --round 2 --out ket-qua/schedule_r2.csv
+     python scripts/session.py ket-qua/frame_lists/frames_all.txt NA BD DC MH --round 2 --out ket-qua/schedule_r2.csv
      ```
 
 ---
