@@ -1,0 +1,35 @@
+﻿round,lat,stage,frame,box_id,source_id,ma_loi,luat,xu_ly,ghi_chu
+2,L2,T,s04f15,4761,10,E8,R_OCCLUSION,da_sua,cam01/cam06: thân xe trắng xa bị lan can vàng che phần dưới.
+2,L2,T,s04f15,4764,17,E8,R_OCCLUSION,da_sua,cam09/cam08: xe trắng phía sau bị xe đen gần hơn che một phần.
+2,L2,T,s04f15,4765,20,E6,R_PTS,giu_co_giai_trinh,"Camera cam09/cam08 xác nhận xe thật; hộp đang occluded=1. Chỉ có 3/2 điểm trong hộp; không tự xóa theo R_PTS, giữ hình học và chuyển K1 xác minh thêm."
+2,L2,T,s04f15,4766,23,E8,R_OCCLUSION,da_sua,cam09/cam08: xe trắng xa bị xe đen gần hơn che bên trái.
+2,L2,T,s04f18,4775,34,E8,R_OCCLUSION,da_sua,cam09: xe xám gần máy ở bên phải che một phần xe đen phía sau.
+2,L2,T,s04f18,4776,35,E8,R_OCCLUSION,da_sua,cam09: xe xám gần máy che một phần xe đỏ; cam03 xác nhận đầu xe đỏ.
+2,L2,T,s04f18,4780,39,E8,R_OCCLUSION,da_sua,cam09: xe xanh/đen ở gần che xe xám xa; cam03 thấy xe xám thật.
+2,L2,T,s04f18,4781,40,E8,R_OCCLUSION,da_sua,cam03: xe đen gần máy che một phần bên trái đuôi xe xám.
+2,L2,T,s04f18,4783,42,E8,R_OCCLUSION,da_sua,cam09: xe xanh gần hơn che một phần xe xanh xa; cam03 thấy đuôi xe.
+2,L2,T,s04f18,4786,45,E8,R_OCCLUSION,da_sua,cam09/cam08: xe xanh gần máy che một phần đầu xe trắng xa.
+2,L2,T,s04f21,4792,52,E8,R_OCCLUSION,da_sua,cam05/cam06: xe đen/xám ở làn gần che phần đuôi/sườn sedan bạc; đây là xe khác có trong cảnh.
+2,L2,T,s04f21,4798,58,E8,R_OCCLUSION,da_sua,cam09: xe sedan xám gần máy che một phần đầu xe đen phía sau.
+2,L2,T,s04f21,4799,60,E8,R_OCCLUSION,da_sua,"cam05/cam09: xe ở phía trước che phần dưới đầu xe xa, chỉ còn phần trên rõ."
+2,L2,T,s04f21,4803,65,E8,R_OCCLUSION,da_sua,cam05: sedan xám gần máy che một phần đầu xe xám phía sau.
+2,L2,T,s04f21,4804,66,E8,R_OCCLUSION,da_sua,cam09: xe xám gần máy che một phần xe trắng xa; cam05 có xe xám cùng tia nhìn.
+2,L2,T,s04f21,4805,67,E8,R_OCCLUSION,da_sua,cam09/cam05: xe hai bánh và van che một phần xe trắng phía sau.
+2,L2,T,s04f21,4808,70,E8,R_OCCLUSION,da_sua,cam07: van bên trái và xe hai bánh bên phải che một phần xe bạc.
+2,L2,T,s04f21,4809,71,E8,R_OCCLUSION,da_sua,cam07: xe trắng gần máy che một phần sườn xe đen ở xa.
+2,L2,T,s04f21,4811,143,E8,R_OCCLUSION,da_sua,cam01: xe xám gần máy che phần dưới xe bạc; cam07 xác nhận đuôi xe.
+2,L2,T,s04f23,4827,85,E8,R_OCCLUSION,da_sua,cam01/cam09: xe đỏ gần máy che một phần bên trái đuôi xe trắng.
+2,L2,T,s04f23,4831,89,E8,R_OCCLUSION,da_sua,cam09/cam08: xe đen gần máy che một phần bên trái xe trắng xa.
+2,L2,T,s04f23,4835,93,E8,R_OCCLUSION,da_sua,cam08: SUV trắng phía trước che phần dưới xe đen ở phía sau.
+2,L2,T,s04f23,4836,94,E8,R_OCCLUSION,da_sua,cam05: lan can vàng che phần dưới SUV trắng phía bên kia đường.
+2,L2,T,s04f23,4837,95,E8,R_OCCLUSION,da_sua,cam06/cam05: sedan bạc gần máy che một phần bên phải xe đen.
+2,L2,T,s04f23,4838,96,E8,R_OCCLUSION,da_sua,cam07: xe xám ở bên trái che một phần xe trắng xa; cam08 xác nhận xe trắng.
+2,L2,T,s04f26,4849,106,E8,R_OCCLUSION,da_sua,cam01: xe đỏ gần máy che một phần bên phải xe đen phía sau.
+2,L2,T,s04f26,4854,111,E8,R_OCCLUSION,da_sua,cam03: xe đen gần máy che bên trái đầu xe trắng xa.
+2,L2,T,s04f26,4855,112,E8,R_OCCLUSION,da_sua,cam09/cam08: người và xe hai bánh che một phần xe đen phía sau.
+2,L2,T,s04f26,4856,113,E8,R_OCCLUSION,da_sua,cam05: lan can che một phần xe trắng ở phía bên kia đường.
+2,L2,T,s04f26,4860,119,E8,R_OCCLUSION,da_sua,"cam05: lan can vàng che xe xa, cam09 xác nhận có xe."
+2,L2,T,s04f28,4869,129,E8,R_OCCLUSION,da_sua,cam03/cam01: xe đỏ gần máy che một phần bên trái đuôi xe xám.
+2,L2,T,s04f28,4875,135,E8,R_OCCLUSION,da_sua,cam05: lan can vàng che xe xa; cam01 xác nhận xe thật.
+2,L2,T,s04f28,4876,136,E8,R_OCCLUSION,cho_phan_xu,"Car nguồn136 ở 17.58m cùng tia với Cyclist139 ở 11.72m. Crop cam09/cam08 chủ yếu thấy người/xe hai bánh phía trước; 40 điểm có nhiều điểm nền. Chưa xác minh riêng thân xe phía sau, giữ lớp/hình học/occluded và chuyển LOW_VISIBILITY; không đổi Car thành Cyclist theo crop của vật ở gần."
+2,L2,T,s04f28,4878,141,E6,R_PTS,giu_co_giai_trinh,"Camera cam09/cam08 xác nhận xe thật; hộp đang occluded=1. Chỉ có 3/2 điểm trong hộp; không tự xóa theo R_PTS, giữ hình học và chuyển K1 xác minh thêm."

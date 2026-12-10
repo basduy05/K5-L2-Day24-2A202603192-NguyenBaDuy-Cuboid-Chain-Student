@@ -21,7 +21,7 @@ Cả T/K1/K2 có một cờ script R_DAY tại s04f59/4241. Nền vòng4m cho l�
 | K1, luot=2 | BD | audit_r2_L4_K1_BD.csv | 4 E5 | 0 |
 | K2, luot=3 | NA | audit_r2_L4_K2_NA.csv | 4 E5 | 0 |
 
-Các dòng đều round=2, lat=L4, tac_gia=MH, nguon_loi=PL, da_sua=khong và co_bi_script_co=khong. E5 không có hộp ở đầu vào nên box_id trống. Cùng bốn vật được ghi ở mỗi lượt vì vẫn chưa sửa, không phải tám người thiếu khác nhau và không đồng loạt gọi là lỗi người kiểm trước bỏ sót.
+Các dòng đều round=2, lat=L4, tac_gia=MH, nguon_loi=PL, da_sua=khong và co_bi_script_co=0. E5 không có hộp ở đầu vào nên box_id trống. Cùng bốn vật được ghi ở mỗi lượt vì vẫn chưa sửa, không phải tám người thiếu khác nhau và không đồng loạt gọi là lỗi người kiểm trước bỏ sót.
 
 Bốn vật: người áo/mũ vàng s04f54 (trong30m), người áo/mũ vàng s04f56 (trên30–50m), hai người gần xe đẩy s04f59 (trên30–50m). Camera xác minh có người nhưng cụm ROI có thể nằm trên nền/hàng rào/xe đẩy và các view chưa chốt cùng tâm3D. Theo CR-04 giữ ca chờ, không thêm hộp lên tọa độ nền chỉ để đủ số. Ca s04f54 là E5 nang đã ghi audit; cần xử lý/phân xử trước nghiệm thu.
 
