@@ -42,6 +42,7 @@ Sau mốc vòng 1 ở trên, NA đã thông báo Labcoach xác nhận CR-01..05.
 | Snapshot | Đầu vào | Nơi lưu | Kết quả |
 | --- | --- | --- | --- |
 | r2_L1_T.csv | r1_L1_K2.csv,101 hộp | Task47/job47 local NA | 101 hộp, chỉ sửa11 occluded; giữ ID và hình học. |
+| r2_L1_K1.csv | K1 DC từ ede6599,102 hộp, hộp mới ID tạm DC-r2-L1-1 | Task47/job47 local NA | Áp2 sửa DC bàn giao, xuất102 hộp; ID mới4879, map id_maps/r2_L1_K1.csv. Giữ bản nhận trong Git/local; T không đổi, chưa làm K2 BD. |
 | r2_L3_K1.csv | r2_L3_T.csv,68 hộp, ID task35 DC | Task54 local NA | Đồng bộ2 hộp mới của tác giả trước kiểm; snapshot68 hộp giữ lớp/hình học/occluded củaT; ánh xạ id_maps/r2_L3_K1.csv. Audit K1 chỉ có tiêu đề vì chưa có lỗi mới chắc chắn. |
 | r2_L4_K1.csv | r2_L4_T.csv,60 hộp của MH | Task48/job48 local NA, hỗ trợ vaiBD | Đồng bộ yaw4228 của tác giả trước kiểm; không sửa nhãn trong K1, ghi4 E5 còn chờ. |
 | r2_L4_K2.csv | r2_L4_K1.csv,60 hộp | Task48/job48 local NA | 60 hộp, không sửa nhãn; cùng4 E5 còn chờ và1 cờ nền chưa phân xử. |

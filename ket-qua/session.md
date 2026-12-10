@@ -60,14 +60,14 @@ Xem hướng dẫn upload và bảng phân công tại `ngay-24/sequence04.md`.
 
 Theo yêu cầu kiểm ngoại tuyến của NA, K2 L3 được lưu trên bản CVAT local task54 và K1 L4 trên bản local task48; có snapshot ID server thật và bảng ánh xạ ID trong id_maps. Audit dùng ID đầu vào đúng lượt; chi tiết và 5 E5 L4 chưa sửa nằm trong review_provenance.md. Chưa sửa task35 trên máy DC hoặc task gốc trên máy MH.
 
-Đã thêm 24 dòng audit K2 L3 và 32 dòng K1 L4; tổng audit vòng1 hiện 125 dòng. K1 L4 sửa 27 dòng và giữ 5 E5 chờ định vị. Bổ sung checks.py có 6 luật, số đo 42/110 recall và 42/211 precision tối thiểu theo audit, cùng 5 CR chờ duyệt. NA xác nhận chưa có phê duyệt Coach; theo yêu cầu mới nhất chưa đưa guideline_v1.md vào hồ sơ chính thức. Đầu vào r0/T/K1 của các lượt trước giữ nguyên.
+Đã thêm 24 dòng audit K2 L3 và 32 dòng K1 L4; tổng audit vòng 1 hiện 125 dòng. K1 L4 sửa 27 dòng và giữ 5 E5 chờ định vị. Bổ sung checks.py có 6 luật, số đo 42/110 recall và 42/211 precision tối thiểu theo audit, cùng 5 CR chờ duyệt. NA xác nhận chưa có phê duyệt Coach; theo yêu cầu mới nhất chưa đưa guideline_v1.md vào hồ sơ chính thức. Đầu vào r0/T/K1 của các lượt trước giữ nguyên.
 
 Còn thiếu r1_L4_K2.csv và audit K2 L4 của BD. Vòng2/QC5 chưa thực hiện. Hạn nộp NA thông báo trong phiên làm việc là 23:50 ngày 10/12/2026, giờ Việt Nam.
 
 
 ## Bổ sung K2 L4 trước hạn 23:50
 
-Theo yêu cầu NA, đã thực hiện hỗ trợ vai BD kiểm K2 L4 trên bản CVAT local task48: xem 57 hộp trong 50 m và quét 42 camera/frame; sửa E8 cho 4190/4201 và thêm Cyclist 4749 ở s04f56. Xuất r1_L4_K2.csv với 60 hộp, audit K2 7 dòng (3 co, 4 E5 khong). Bản K1 59 hộp giữ nguyên. Audit tổng 132 dòng; script_eval chạy lại cho recall 43/112 và precision tối thiểu 43/211. Bốn E5 còn chờ tâm 3D, các ca tư thế/đáy chưa rõ chuyển Coach phân xử. Không xác nhận Duy trực tiếp kiểm hoặc task máy MH đã được sửa. Đã đủ cấu trúc snapshot vòng1; chưa phải nghiệm thu nhãn đúng hoàn toàn. Chưa có CR được Coach duyệt, chưa thực hiện Vòng2/QC5.
+Theo yêu cầu NA, đã thực hiện hỗ trợ vai BD kiểm K2 L4 trên bản CVAT local task48: xem 57 hộp trong 50 m và quét 42 camera/frame; sửa E8 cho 4190/4201 và thêm Cyclist 4749 ở s04f56. Xuất r1_L4_K2.csv với 60 hộp, audit K2 7 dòng (3 co, 4 E5 khong). Bản K1 59 hộp giữ nguyên. Audit tổng 132 dòng; script_eval chạy lại cho recall 43/112 và precision tối thiểu 43/211. Bốn E5 còn chờ tâm 3D, các ca tư thế/đáy chưa rõ chuyển Coach phân xử. Không xác nhận Duy trực tiếp kiểm hoặc task máy MH đã được sửa. Đã đủ cấu trúc snapshot vòng 1; chưa phải nghiệm thu nhãn đúng hoàn toàn. Chưa có CR được Coach duyệt, chưa thực hiện Vòng2/QC5.
 
 
 ## Quyet dinh guideline v1
@@ -85,7 +85,7 @@ Tính bằng `scripts/prelabel.py cost` từ r0 đến r1_K2 (chi phí = 0.3·x�
 | L3 | 69 → 66 | 47/11/11/8 | 16.8 | 66 | 74.5% |
 | L4 | 113 → 60 | 44/7/62/9 | 31.1 | 60 | 48.2% |
 
-Audit vòng1 gộp 132 dòng, kiểm lại bằng bộ gom: 132/132 đủ mã lỗi/mức/bằng chứng.
+Audit vòng 1 gộp 132 dòng, kiểm lại bằng bộ gom: 132/132 đủ mã lỗi/mức/bằng chứng.
 
 ## Ghi chú L3 T Vòng2 (DC)
 
@@ -104,6 +104,10 @@ Audit vòng1 gộp 132 dòng, kiểm lại bằng bộ gom: 132/132 đủ mã l�
 - Đầu vào `r2_L1_T.csv` của NA (101 hộp, ID task47). Kiểm offline theo guideline v1: chạy `checks.py` (5 cờ), quét cụm LiDAR ngoài hộp trong 50 m (52 cụm cỡ xe/người) và chiếu lên camera; xem riêng 12 cụm gần (≤30 m) cùng các cờ.
 - Ghi audit `audit_r2_L1_K1_DC.csv` (lượt 2, 2 dòng, có cột `co_bi_script_co`):
   - s04f03 4107 E8 nhe: xe nằm sau xe bạc 4104 trên cam09, bật occluded=1 (cờ R_OCCLUSION đúng; ca chờ của T được đóng).
-  - s04f13 E5 nang: người đi xe máy làn ngược sau lan can, d=21.5 m, 61 điểm trùng người trên cam05. Thêm Cyclist `DC-r2-L1-1` (20.42;6.87). Đóng ca chờ "người lái xe máy sau lan can s04f13" của vòng1.
+  - s04f13 E5 nang: người đi xe máy làn ngược sau lan can, d=21.5 m, 61 điểm trùng người trên cam05. Thêm Cyclist `DC-r2-L1-1` (20.42;6.87). Đóng ca chờ "người lái xe máy sau lan can s04f13" của vòng 1.
 - Giữ nguyên: cờ 4679 (camera xác minh, CR-04), 4098/4102 (nền sát xe đạt, CR-01), 4130 (ca chờ của T). Các cụm còn lại là lan can, bồn cây, cột, cây đỗ không người hoặc điểm phía sau xe khác cùng tia nhìn (4174, 4139, bus 4180); s04f10 nhóm xe máy sát tường xa sau lan can không thấy rõ người lái, giữ ca chờ LOW_VISIBILITY.
 - `snapshots/r2_L1_K1.csv`: 102 hộp; chạy lại `checks.py` còn 4 cờ đã giải trình. Đây là bản kiểm offline: NA cần áp 2 thay đổi lên task47 rồi xuất lại để hộp mới có ID server; Duy dùng file này cho lượt 3, hộp mới tạm mang ID `DC-r2-L1-1`.
+
+## NA áp bản K1 L1 DC trên task47
+
+Sau khi nhận commit ede6599, NA đối chiếu2 ca với camera/point cloud, lưu occluded4107 và thêm Cyclist tại(20.42;6.87;-1.03), giữ hình học DC bàn giao. Hộp mới nhận ID server4879; xuất lại r2_L1_K1.csv gồm102 hộp, kèm id_maps/r2_L1_K1.csv. Đã sao lưu trước sửa, kiểm readback và xác nhận các hộp khác không đổi; T101 hộp giữ nguyên. Bản K1 offline gốc còn trong lịch sử Git và bản sao local. Đếm lại hộp mới có67 điểm trong thể tích, khác phép đếm61 theo ROI mà DC ghi, không sửa lời ghi nguồn của DC. Audit dùng ID từT, E5 vẫn để trống box_id. BD tự kiểm K2 trên bản K1 mới; NA chưa làm lượt 3 thay BD.

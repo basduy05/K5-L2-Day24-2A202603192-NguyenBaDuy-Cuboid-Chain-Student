@@ -1,5 +1,5 @@
 {
-  "base_commit": "8570928b22b7f04d5d7884e814d3831ce09abea4",
+  "base_commit": "c8f2bab17140e55cd5ce9b1c6cafc8917a8eb504",
   "snapshot_stats": {
     "r1_L1_T.csv": {
       "total": 94,
@@ -29,6 +29,11 @@
     "r2_L1_T.csv": {
       "total": 101,
       "within_50m": 101,
+      "frames": 6
+    },
+    "r2_L1_K1.csv": {
+      "total": 102,
+      "within_50m": 102,
       "frames": 6
     },
     "r2_L2_T.csv": {
@@ -82,6 +87,10 @@
     "4155"
   ],
   "NA_round2_audits": {
+    "ket-qua/audit_r2_L1_K1_DC.csv": {
+      "rows": 2,
+      "fixed": 2
+    },
     "ket-qua/audit_r2_L3_K1_NA.csv": {
       "rows": 0,
       "fixed": 0
@@ -92,7 +101,6 @@
     }
   },
   "missing_round2_snapshots": [
-    "r2_L1_K1.csv",
     "r2_L1_K2.csv",
     "r2_L2_K1.csv",
     "r2_L2_K2.csv",
@@ -110,6 +118,7 @@
     "ket-qua/snapshots/r1_L4_T.csv": "e61d9f78ad088ce263d25a85ee7b36286c7f91a563af218718bc669019f6466c",
     "ket-qua/snapshots/r1_L1_K2.csv": "7eea511f37014b060d1f152bd471760a318b01b7c98b3ceac0e75b6e8492fd15",
     "ket-qua/snapshots/r2_L1_T.csv": "3158c198324088764e45a7d6e35f15c934204f87f71cb06f823dc026f1cdbf74",
+    "ket-qua/snapshots/r2_L1_K1.csv": "370ec136fb00c87792749b170df485fbf0b846a66c91d082a9f98a6812826895",
     "ket-qua/snapshots/r2_L2_T.csv": "05a98661dffe855c623960604ff11795d07d0a528c82d4f766f0425e28720b40",
     "ket-qua/snapshots/r2_L3_T.csv": "257e71747f74a35ccb5da289ea586d7b828a75e129cd60638995b4591640b04a",
     "ket-qua/snapshots/r2_L3_K1.csv": "f0c795bce3b0b0975a2ad02efd2477215736c131ec7a5741b7349988c94b5283",
@@ -124,6 +133,8 @@
     "ket-qua/gate_r2_L3_K1_NA.csv": "68fd3350ca8e7de56865f6fd02fcf93795d6a2c58ecc0edbd4c5ddcc8db5d58f",
     "ket-qua/gate_r2_L4_K2_NA.csv": "11da26966a243b3ea679f6d7a3f428f78d2bab42c127d9b1bf2b1b65e870e5a9",
     "ket-qua/audit_r2_L3_K1_NA.csv": "2775ff6c687fb680cbb1cf961c8d8522b51926d423846c2d2d671f90d5de16d9",
-    "ket-qua/audit_r2_L4_K2_NA.csv": "a266dc7ec3eb97210dfdb03b7077b9725157053c267c4c40c67968ba839749be"
+    "ket-qua/audit_r2_L4_K2_NA.csv": "a266dc7ec3eb97210dfdb03b7077b9725157053c267c4c40c67968ba839749be",
+    "ket-qua/audit_r2_L1_K1_DC.csv": "b86669ac891ee54c6b3f27bee20b93647561461315a73298c98daf507ba4ccd6",
+    "ket-qua/id_maps/r2_L1_K1.csv": "ada2c2456efa942a628efe4e02e9bc45799e1ca4ffec9e7a58e6db201e086ce5"
   }
 }

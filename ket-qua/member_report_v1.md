@@ -1,6 +1,6 @@
 # Báo cáo cải thiện v1 — nhóm ai20k
 
-Cập nhật ngày 11/12/2026, đối chiếu dữ liệu trên main tại `8570928`. Phần thực hiện của NA đã có snapshot, audit và cổng QC. Số đo sau kiểm chéo vòng 2 còn chờ đầu vào của nhóm; báo cáo này chưa chốt tỷ lệ đạt mục tiêu. Bằng chứng số hộp, số dòng audit và SHA-256 nằm trong [na_report_evidence.json](na_report_evidence.json).
+Cập nhật ngày 11/12/2026, bổ sung K1 L1 của DC từ `ede6599` và bản xuất server task47 sau khi NA áp sửa. Phần thực hiện của NA đã có snapshot, audit và cổng QC. Số đo sau kiểm chéo vòng 2 còn chờ đầu vào của nhóm; báo cáo này chưa chốt tỷ lệ đạt mục tiêu. Bằng chứng số hộp, số dòng audit và SHA-256 nằm trong [na_report_evidence.json](na_report_evidence.json).
 
 ## Chỉ số và kết quả vòng 2
 
@@ -8,7 +8,7 @@ Giữ định nghĩa của [member_report_v0.md](member_report_v0.md): số lỗ
 
 | Vai | Lỗi T vòng 1 / hộp T | v1: lỗi/10 hộp | Mục tiêu trước vòng 2 | Hộp T vòng 2 | Kết quả vòng 2 hiện có | Tỷ lệ đạt mục tiêu |
 | --- | ---: | ---: | ---: | ---: | --- | --- |
-| NA | 7/94 | 0.745 | ≤0.40 | 101 | Đã xuất T; chưa có K1 DC và K2 BD để đo lỗi sau kiểm chéo | Chưa tính |
+| NA | 7/94 | 0.745 | ≤0.40 | 101 | K1 DC ghi2 lỗi nguồnPL đã sửa; đã lưu/xuất102 hộp trên task47, chờ K2 BD để chốt | Chưa tính |
 | BD | 2/130 | 0.154 | ≤0.10, đề xuất | 127 | Đã có T; chờ K1 MH và K2 DC | Chưa tính |
 | DC | 4/65 | 0.615 | ≤0.30, đề xuất | 68 | Đã có T/K1; K1 NA chưa xác minh thêm lỗi; chờ K2 MH | Chưa tính |
 | MH | 3/60 | 0.500 | ≤0.20, đề xuất | 60 | Có T/K1/K2; hai audit ghi cùng4 E5 nguồnPL còn chờ, không tính thành8 vật hoặc4 lỗi doT tạo | Chưa chốt cùng audit tổng |
@@ -27,7 +27,9 @@ Khi đủ audit vòng 2, đặt `v2 = lỗi nguồnT vòng 2 / hộpT vòng 2 ×
 
 Mỗi phần có6 frame. Các lượt trên được hỗ trợ trong phiên làm việc trên máy NA. L4 K1 hỗ trợ vaiBD và K2 NA dùng cùng phiên, không coi đó là hai lượt kiểm độc lập của hai người. Không xác nhận task trên máy DC/MH đã được sửa; snapshot dùng ID server local thật và bảng ánh xạ đi kèm.
 
-Hành động cải thiện của NA: quét7 camera của từng frame, xác minh vật bị che bằng camera thay vì bật thuộc tính chỉ theo giao tia; đối chiếu cụm điểm của hộp mới ở view thứ hai; tách nền sát vật với nền sân/đường khác cao độ. L1 giữ2 cờ nền đã giải trình ở4098/4102, hộp4679 camera-only và2 ca chờ4107/4130. Việc giảm11 cờ không chứng minh giảm11 lỗi nguồnT sau kiểm chéo hoặc accuracy tăng.
+Hành động cải thiện của NA: quét7 camera của từng frame, xác minh vật bị che bằng camera thay vì bật thuộc tính chỉ theo giao tia; đối chiếu cụm điểm của hộp mới ở view thứ hai; tách nền sát vật với nền sân/đường khác cao độ. Ở T L1 có2 cờ nền đã giải trình4098/4102, hộp4679 camera-only và2 ca chờ4107/4130. K1 DC đã đóng4107 và ca người lái xe sau lan can s04f13;4130 còn chờ. Việc giảm11 cờ ở T không chứng minh giảm11 lỗi nguồnT sau kiểm chéo hoặc accuracy tăng.
+
+Sau nhận K1 của DC, NA đối chiếu cam05/cam06 và cụm điểm hộp mới:67 điểm trong hộp, đáy cách nền ước tính0.016m. Số67 là phép đếm lại của NA, không thay số61 DC ghi trong audit theo ROI của bạn. Đã bật occluded4107 và thêm Cyclist ID server4879 trên task47, đọc lại API và xuất K1 thật102 hộp;101 hộp gốc chỉ4107 đổi thuộc tính. Bản K1 DC ban đầu có ID tạm `DC-r2-L1-1` được giữ trong lịch sử Git/bản sao local; `id_maps/r2_L1_K1.csv` nối sang4879. T101 hộp giữ nguyên. Đây là áp sửa K1 được bàn giao, không làm thay lượt K2 của BD.
 
 ## Thay đổi mẫu số, vai và quy tắc
 
@@ -37,9 +39,9 @@ Guideline v1 áp dụng5 CR có trạng thái `da_duyet`, nguồn phê duyệt l
 
 ## Ba kết luận từ số liệu hiện có
 
-1. NA đã tự sửa11 thuộc tính trước bàn giao T; cờ L1 giảm16 xuống5, tương đương68.75% số cờ ban đầu. Tỷ lệ lỗi sau kiểm chéo vẫn chưa đo vì thiếu2 snapshot K1/K2 L1 và audit tương ứng.
+1. NA đã tự sửa11 thuộc tính trước bàn giao T; cờ L1 giảm16 xuống5, tương đương68.75% số cờ ban đầu. K1 DC sau đó ghi2 lỗi nguồnPL, không cộng vào lỗi doNA tạo; tỷ lệ sau vòng 2 chưa chốt vì chờ K2 BD và audit tương ứng.
 2. K1 L3 xuất68 hộp, trong đó67 hộp trong 50 m;0 dòng lỗi chắc chắn mới không đồng nghĩa0 lỗi còn tồn tại. Hai cờ E8 và ca LOW_VISIBILITY vẫn có giải trình riêng, chờ K2 độc lập.
-3. K2 L4 còn4 E5 chưa sửa trên3 frame: một ca được audit ghi nang và3 ca chinh. Không thể kết luận Release. Toàn nhóm hiện có7/12 snapshot vòng 2; chưa đủ khóa4 bản K2 cho QC5.
+3. K2 L4 còn4 E5 chưa sửa trên3 frame: một ca được audit ghi nang và3 ca chinh. Không thể kết luận Release. Toàn nhóm hiện có8/12 snapshot vòng 2; chưa đủ khóa4 bản K2 cho QC5.
 
 ## Việc cần cập nhật khi nhận đủ dữ liệu
 
