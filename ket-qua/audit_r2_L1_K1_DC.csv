@@ -1,0 +1,3 @@
+﻿round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L1,s04f03,4107,Car,NA,DC,2,E8,nhe,co,PL,"R-SEQ04-05: cam09 chỉ thấy mép trái xe; thân xe nằm sau xe bạc 4104 (y=24.1, cùng tia nhìn, 4107 ở y=38.7). Điểm LiDAR chỉ còn ở mép trái. Cờ R_OCCLUSION của checks.py đúng; T để chờ phân xử, K1 bật occluded=1.",1
+2,L1,s04f13,,Cyclist,NA,DC,2,E5,nang,co,PL,"R-SEQ04-01/08: người đi xe máy làn ngược sau lan can tại x=20.42 y=6.87, d=21.5 m. Cụm 61 điểm (1.2x0.5x1.6 m, nền -1.88) trùng người đội mũ trên cam05. K1 thêm Cyclist 1.9x0.8x1.7, yaw 1.6, occluded=1 (lan can). Đóng ca chờ 'người lái xe máy sau lan can s04f13' từ vòng1.",0

@@ -98,3 +98,12 @@ Audit vòng1 gộp 132 dòng, kiểm lại bằng bộ gom: 132/132 đủ mã l�
   - các hộp pre-label bị xóa ở s04f36 (p9, p15 nằm trên lan can/đã có 4500; p13 là điểm phía sau xe 4452 cùng tia nhìn) và s04f41/s04f44 (đã thay bằng Cyclist 4504/4496);
   - 2 cờ R_OCCLUSION của `checks.py` (4463 s04f36, 4485 s04f41): camera thấy rõ thân xe, không bị che → giữ occluded=0, ghi là cờ nhầm.
 - Kết quả `snapshots/r2_L3_T.csv`: 68 hộp; chi phí r0 → r2_T = 18.8 (tiết kiệm 72.4%). DC đã ghi lên task35 bằng `local/dong_bo_task.py --apply` (24 occluded, 2 hộp mới); đọc lại DB task35 khớp snapshot 68/68, hai hộp mới nhận ID server 4505/4506. Lượt K1 (NA) lấy box_id từ file này.
+
+## Ghi chú L1 K1 Vòng2 (DC)
+
+- Đầu vào `r2_L1_T.csv` của NA (101 hộp, ID task47). Kiểm offline theo guideline v1: chạy `checks.py` (5 cờ), quét cụm LiDAR ngoài hộp trong 50 m (52 cụm cỡ xe/người) và chiếu lên camera; xem riêng 12 cụm gần (≤30 m) cùng các cờ.
+- Ghi audit `audit_r2_L1_K1_DC.csv` (lượt 2, 2 dòng, có cột `co_bi_script_co`):
+  - s04f03 4107 E8 nhe: xe nằm sau xe bạc 4104 trên cam09, bật occluded=1 (cờ R_OCCLUSION đúng; ca chờ của T được đóng).
+  - s04f13 E5 nang: người đi xe máy làn ngược sau lan can, d=21.5 m, 61 điểm trùng người trên cam05. Thêm Cyclist `DC-r2-L1-1` (20.42;6.87). Đóng ca chờ "người lái xe máy sau lan can s04f13" của vòng1.
+- Giữ nguyên: cờ 4679 (camera xác minh, CR-04), 4098/4102 (nền sát xe đạt, CR-01), 4130 (ca chờ của T). Các cụm còn lại là lan can, bồn cây, cột, cây đỗ không người hoặc điểm phía sau xe khác cùng tia nhìn (4174, 4139, bus 4180); s04f10 nhóm xe máy sát tường xa sau lan can không thấy rõ người lái, giữ ca chờ LOW_VISIBILITY.
+- `snapshots/r2_L1_K1.csv`: 102 hộp; chạy lại `checks.py` còn 4 cờ đã giải trình. Đây là bản kiểm offline: NA cần áp 2 thay đổi lên task47 rồi xuất lại để hộp mới có ID server; Duy dùng file này cho lượt 3, hộp mới tạm mang ID `DC-r2-L1-1`.
