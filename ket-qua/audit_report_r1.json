@@ -51,6 +51,16 @@
       "k1": "MH",
       "ma_loi": "E8",
       "so_loi": 24
+    },
+    {
+      "k1": "NA",
+      "ma_loi": "E5",
+      "so_loi": 5
+    },
+    {
+      "k1": "NA",
+      "ma_loi": "E8",
+      "so_loi": 2
     }
   ]
 }

@@ -6,10 +6,10 @@
 
 Nguồn: [script_eval_r1.json](script_eval_r1.json), [flags_eval_r1.csv](flags_eval_r1.csv), [audit_log_r1.csv](audit_log_r1.csv).
 
-- Audit gồm 125 dòng. Có 110 khóa lỗi đo được trên hộp đầu vào; 15 dòng E5 không có box_id được ghi ngoài mẫu, không đưa vào mẫu số recall.
-- Script phát 211 khóa cờ duy nhất và khớp 42 khóa audit.
-- **Recall = 42/110 = 38.18%. Precision tối thiểu = 42/211 = 19.91%.** JSON làm tròn thành 0.382 và 0.199. Đây là độ khớp cờ với audit, không phải độ chính xác annotation, F1 hay so Gold.
-- 169 cờ chưa khớp audit không được đồng loạt gọi là cờ nhầm: có thể là lỗi người kiểm chưa ghi hoặc là cảnh báo sai. Chưa xem hết các cờ này.
+- Audit gồm 132 dòng. Có 112 khóa lỗi đo được trên hộp đầu vào; 20 dòng E5 không có box_id được ghi ngoài mẫu, không đưa vào mẫu số recall.
+- Script phát 211 khóa cờ duy nhất và khớp 43 khóa audit.
+- **Recall = 43/112 = 38.39%. Precision tối thiểu = 43/211 = 20.38%.** JSON làm tròn thành 0.384 và 0.204. Đây là độ khớp cờ với audit, không phải độ chính xác annotation, F1 hay so Gold.
+- 168 cờ chưa khớp audit không được đồng loạt gọi là cờ nhầm: có thể là lỗi người kiểm chưa ghi hoặc là cảnh báo sai. Chưa xem hết các cờ này.
 
 | Luật | Điều kiện phát cờ | Cờ / khớp audit trên dữ liệu thật |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ Nguồn: [script_eval_r1.json](script_eval_r1.json), [flags_eval_r1.csv](flags_e
 | R_PTS | Dưới 5 điểm trong hộp; cần camera xác minh E6 | 4 / 1 |
 | R_DUPLICATE — mới | Cùng lớp, BEV-IoU >0.70 và giao chiều cao ít nhất 50% | 0 / 0 |
 | R_YAW — mới | Trục chính đám điểm đủ dài lệch trục hộp >30 độ; có điều kiện đủ điểm/độ phủ | 0 / 0 |
-| R_OCCLUSION — mới | Hộp đang occluded=0 và vật khác chặn ít nhất 3/9 tia mô phỏng từ LiDAR | 175 / 26 |
+| R_OCCLUSION — mới | Hộp đang occluded=0 và vật khác chặn ít nhất 3/9 tia mô phỏng từ LiDAR | 175 / 27 |
 
 Các luật có 0 cờ có precision chưa xác định, giữ null nếu xuất số đo riêng. R_YAW chỉ biết trục, không phân biệt đầu/đuôi 180 độ; vì vậy không bắt được các lỗi E1 ngược đầu trong audit. R_SIZE dùng lớp ghi trong CSV, nên hộp Car thực tế là Cyclist có thể vẫn lọt khoảng Car. R_OCCLUSION không mô phỏng đầy đủ 7 vị trí camera hoặc hàng rào/cây chưa có hộp, nên chỉ dùng để tìm ca cần xem lại.
 
@@ -44,4 +44,4 @@ python scripts/script_eval.py ket-qua/checks.py ket-qua/audit_log_r1.csv --snaps
 python scripts/audit_report.py ket-qua/audit_log_r1.csv --schedule ket-qua/schedule.csv --out ket-qua/audit_report_r1.json
 ```
 
-Số đo này chốt trước khi BD kiểm K2 L4; phải chạy lại sau khi có audit đó. Không chỉnh tham số để biến ca chưa xem thành đạt. Cổng script chưa thay thế quét camera hoặc nghiệm thu QC5.
+Số đo đã chạy lại sau khi bổ sung audit K2 L4 hỗ trợ vai BD; các E5 còn chờ không đồng nghĩa đã được sửa. Không chỉnh tham số để biến ca chưa xem thành đạt. Cổng script chưa thay thế quét camera hoặc nghiệm thu QC5.

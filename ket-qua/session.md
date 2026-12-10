@@ -63,3 +63,8 @@ Theo yêu cầu kiểm ngoại tuyến của NA, K2 L3 được lưu trên bản
 Đã thêm 24 dòng audit K2 L3 và 32 dòng K1 L4; tổng audit vòng1 hiện 125 dòng. K1 L4 sửa 27 dòng và giữ 5 E5 chờ định vị. Bổ sung checks.py có 6 luật, số đo 42/110 recall và 42/211 precision tối thiểu theo audit, cùng 5 CR chờ duyệt. NA xác nhận chưa có phê duyệt Coach; theo yêu cầu mới nhất chưa đưa guideline_v1.md vào hồ sơ chính thức. Đầu vào r0/T/K1 của các lượt trước giữ nguyên.
 
 Còn thiếu r1_L4_K2.csv và audit K2 L4 của BD. Vòng2/QC5 chưa thực hiện. Hạn nộp NA thông báo trong phiên làm việc là 23:50 ngày 10/12/2026, giờ Việt Nam.
+
+
+## Bổ sung K2 L4 trước hạn 23:50
+
+Theo yêu cầu NA, đã thực hiện hỗ trợ vai BD kiểm K2 L4 trên bản CVAT local task48: xem 57 hộp trong 50 m và quét 42 camera/frame; sửa E8 cho 4190/4201 và thêm Cyclist 4749 ở s04f56. Xuất r1_L4_K2.csv với 60 hộp, audit K2 7 dòng (3 co, 4 E5 khong). Bản K1 59 hộp giữ nguyên. Audit tổng 132 dòng; script_eval chạy lại cho recall 43/112 và precision tối thiểu 43/211. Bốn E5 còn chờ tâm 3D, các ca tư thế/đáy chưa rõ chuyển Coach phân xử. Không xác nhận Duy trực tiếp kiểm hoặc task máy MH đã được sửa. Đã đủ cấu trúc snapshot vòng1; chưa phải nghiệm thu nhãn đúng hoàn toàn. Chưa có CR được Coach duyệt, chưa thực hiện Vòng2/QC5.

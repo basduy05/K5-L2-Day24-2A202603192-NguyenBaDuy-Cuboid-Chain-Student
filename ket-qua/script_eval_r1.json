@@ -9,14 +9,14 @@
     "r1_L4_K1.csv",
     "r1_L4_T.csv"
   ],
-  "audit_so_duoc": 110,
+  "audit_so_duoc": 112,
   "audit_ngoai_mau": {
-    "E5": 15
+    "E5": 20
   },
   "co": 211,
-  "khop": 42,
-  "recall": 0.382,
-  "precision_toi_thieu": 0.199,
+  "khop": 43,
+  "recall": 0.384,
+  "precision_toi_thieu": 0.204,
   "theo_ma_loi": {
     "E1": {
       "audit": 7,
@@ -61,11 +61,11 @@
       "precision_toi_thieu": null
     },
     "E8": {
-      "audit": 77,
+      "audit": 79,
       "co": 175,
-      "khop": 26,
-      "recall": 0.338,
-      "precision_toi_thieu": 0.149
+      "khop": 27,
+      "recall": 0.342,
+      "precision_toi_thieu": 0.154
     }
   },
   "theo_luat": {
@@ -76,8 +76,8 @@
     },
     "R_OCCLUSION": {
       "co": 175,
-      "khop": 26,
-      "precision_toi_thieu": 0.149
+      "khop": 27,
+      "precision_toi_thieu": 0.154
     },
     "R_PTS": {
       "co": 4,
