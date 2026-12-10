@@ -1,0 +1,3 @@
+round,lat,stage,frame,box_id,ma_loi,luat,xu_ly,ghi_chu
+2,L3,K2,s04f36,4716,E8,R_OCCLUSION,chua_xac_minh_loi,Doi chieu cam09/cam05 dong nhat K1 NA: khong thay che ro than xe trang; giu occluded=0.
+2,L3,K2,s04f41,4738,E8,R_OCCLUSION,chua_xac_minh_loi,Doi chieu cam03 dong nhat K1 NA: SUV canh phai chua che ro xe trang; giu occluded=0.

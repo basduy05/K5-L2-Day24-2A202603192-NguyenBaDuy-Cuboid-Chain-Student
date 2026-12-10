@@ -1,0 +1,4 @@
+round,lat,stage,frame,box_id,ma_loi,luat,xu_ly,ghi_chu
+2,L2,K1,s04f15,4765,E6,R_PTS,giu_co_giai_trinh,cam09/cam08 xac nhan xe that occluded=1 (3 diem LiDAR); khong tu xoa theo R-SEQ04-06.
+2,L2,K1,s04f28,4876,E8,R_OCCLUSION,cho_phan_xu,Giu ca cho LOW_VISIBILITY theo gate_r2_L2_T_BD.csv; chua du can cu doi lop/hinh hoc.
+2,L2,K1,s04f28,4878,E6,R_PTS,giu_co_giai_trinh,cam09/cam08 xac nhan BMW trang sau SUV den occluded=1 (2 diem LiDAR); khong tu xoa theo R-SEQ04-06.
