@@ -37,7 +37,8 @@ Xem hướng dẫn upload và bảng phân công tại `ngay-24/sequence04.md`.
 
 ## Ghi chú L1 K1 (DC gom)
 
-- `snapshots/r1_L1_K1.csv` do BD sửa offline trên `r1_L1_T.csv` bằng LiDAR Data-VF, không xuất từ task 47 trên máy NA. Khác `_T` đúng 6 hộp khớp 6 dòng `da_sua=co` trong audit của BD. Task 47 cần được cập nhật 6 sửa này và xuất lại `r1_L1_K1.csv` trước lượt K2.
+- `snapshots/r1_L1_K1.csv` là bản K1 BD xuất từ task 47 sau khi lưu (gói `r1_L1_K1_BD.zip`, SHA256 `86b5871a…5463`, khớp MANIFEST): 97 cuboid / 6 frame. So với `_T`: bật occluded 30 hộp, đảo yaw #4129, thêm Pedestrian #4676 (s04f00), #4677 và #4678 (s04f05). Bản K1 offline 94 hộp trước đó và 7 dòng audit đi kèm đã được thay bằng bản này cùng 35 dòng audit mới của BD.
+- r0 và T của L1 giữ nguyên, khớp checksum trong gói.
 
 ## Ghi chú L2 K1 (DC)
 
@@ -47,5 +48,8 @@ Xem hướng dẫn upload và bảng phân công tại `ngay-24/sequence04.md`.
 
 ## Ghi chú L1 K2 (DC)
 
-- DC kiểm `r1_L1_K1.csv` bằng camera và LiDAR: 11 hộp pre-label bị xóa còn ≥30 điểm đều là hàng rào, bụi cây hoặc tường trên ảnh, nên xóa đúng; không hộp nào lệch đáy quá 0,30 m; các hộp K1 đã sửa khớp vật trên ảnh. Không phát hiện lỗi mới, nên `r1_L1_K2.csv` giống `r1_L1_K1.csv` và audit lượt 3 của L1 không có dòng.
-- Ca chưa chắc: s04f05 vị trí pre-label #4121 (x=22,2 y=-12,6) có sedan tối sau lan can trên cam06, nhưng LiDAR chỉ thấy lan can cao khoảng 1,25 m, nên chưa thêm hộp.
+- DC kiểm K2 offline trên `r1_L1_K1.csv` (97 hộp), không ghi vào task 47. Phương pháp: chiếu mọi hộp ≤50 m lên đủ 7 camera mỗi frame, tìm cụm LiDAR nằm ngoài mọi hộp rồi đối chiếu từng cụm cỡ xe/người với camera, kiểm riêng 3 hộp mới và các ca chờ của BD.
+- 5 dòng audit lượt 3, tất cả `da_sua=khong`: E5 người mũ đỏ s04f00 (vị trí ước tính bằng camera vì MPV #4089 che LiDAR), E7 #4677 (hộp nằm trên cột, người thật ở x=-13,15 y=27,73), E5 người đội mũ trắng s04f05 (d=32,4 m), E5 xe tải trắng trong trạm xăng s04f03 (d≈32 m), E5 ô tô bị #4109 che ở s04f05 (d≈39 m). Hình học đề xuất nằm trong `ghi_chu` của từng dòng.
+- Ca chờ của BD đã đóng: cờ nền #4098, #4102, #4130 là cờ nhầm (điểm thấp nhất của #4130 là -1,80 so với đáy -1,75); #4105 là xe trắng có thật sau nhóm người đi bộ; ca "người ngồi" ở s04f05 thực ra là hai người đứng/đi (cụm A và B ở trên).
+- Ca còn chờ: #4171 lớp Truck sau bụi cây (s04f00); người lái xe máy sau lan can s04f13 (LiDAR chỉ thấy dải bụi cây trên dốc cỏ, không tách được người); nhóm người xa ở trạm xăng s04f05 (49–63 m).
+- Chưa có `r1_L1_K2.csv`: NA áp các sửa trên task 47, lưu rồi xuất. Tệp `r1_L1_K2.csv` DC đẩy trước đó (sao chép K1 cũ 94 hộp) đã bị gỡ.
