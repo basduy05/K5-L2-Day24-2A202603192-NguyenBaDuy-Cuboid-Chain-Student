@@ -6,8 +6,26 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s04f10,4181,Bus,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: dinh hop +0.971m cat mat 17 diem noc Bus (z den +1.08m); nang dinh len +1.100m (h=3.26m, giu day -2.158m)."
 1,L1,s04f10,4182,Car,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: l=5.34m va w=2.39m vuot Bang 4.3 Car (3.8-5.3, 1.7-2.1) trong khi cum 69 diem span u=4.30m v=2.02m; thu gon l=4.60m w=2.04m va can tam."
 1,L1,s04f13,4183,Car,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: h=2.25m vuot Bang 4.3 Car (1.4-2.1), dinh hop +0.400m du 0.11m tren noc xe p99=+0.287m; giam h ve 2.10m (z=-0.785m)."
-1,L3,s04f36,4462,Car,DC,MH,2,E1,nang,co,PL,"R-SEQ04-02: cam01 thay duoi xe/den hau nhung truc +X quay nguoc 180 deg (yaw=90.3 deg so voi lan cung chieu ~270 deg); da xoay ve 270.3 deg."
-1,L3,s04f38,4468,Car,DC,MH,2,E1,nang,co,PL,"R-SEQ04-02: cam05 thay den hau va bien so sau xe nhung truc +X quay nguoc 180 deg (yaw=270.8 deg so voi lan nguoc chieu ~90 deg); da xoay ve 90.8 deg."
-1,L3,s04f38,4468,Car,DC,MH,2,E8,nhe,co,T,"R-SEQ04-05: cam05 cho thay xe bi lan can vang che mot phan than nhung occluded=0; da bat occluded=1."
+1,L2,s04f15,13,Car,BD,DC,2,E6,chinh,co,T,"R-SEQ04-07: hop dat tai tam cam bien (d<0.5m, 721 diem la than xe ego), khong camera nao thay vat; xoa nhu L1/L3 da lam - de NA ghi quy tac xe ego vao guideline v1."
+1,L2,s04f15,20,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: cam09/cam08 thay khung noi tren noc SUV den, day -1.14m vs nen -1.65m (dz=+0.51m); da doi ca hop z -0.414->-0.925."
+1,L2,s04f15,20,Car,BD,DC,2,E8,nhe,co,PL,"R-SEQ04-05: 0 diem LiDAR vi SUV den bi xe phia truoc (#3/#34) che theo huong cam bien, cam09 van thay than xe; da bat occluded=1."
+1,L2,s04f15,22,Car,BD,DC,2,E6,chinh,co,PL,"R-SEQ04-07: 1 diem LiDAR trong hop (d=27.9m); cam09/cam05 chi thay hang rao vang va bui cay sau rao, khong co xe; da xoa."
+1,L2,s04f15,23,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -1.12m cao/thap hon nen -1.54m (dz=+0.42m), cam09 thay xe trang xa sau xe den; da doi ca hop z -0.376->-0.792, giu h=1.49."
+1,L2,s04f18,41,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -1.17m cao/thap hon nen -1.66m (dz=+0.49m), cam09/cam05 thay xe sau rao; da doi ca hop z -0.406->-0.891, giu h=1.53."
+1,L2,s04f18,43,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -1.36m cao/thap hon nen -1.73m (dz=+0.37m), cam01/cam06 thay xe toi o lan doi dien; da doi ca hop z -0.520->-0.888, giu h=1.69."
+1,L2,s04f18,48,Car,BD,DC,2,E6,chinh,co,PL,"R-SEQ04-07: hop dat tai tam cam bien (d<0.5m, 578 diem la than xe ego), khong camera nao thay vat; xoa nhu L1/L3 da lam - de NA ghi quy tac xe ego vao guideline v1."
+1,L2,s04f21,,Truck,BD,DC,2,E5,nang,co,T,"R-SEQ04-08/01: cam06 thay xe van cho hang trang (d=9.9m, 4050 diem, cao 2.3m, dai 5.3m) khong co hop; pre-label #72 (Car 3.38m sai huong) bi T xoa. Da them Truck x=9.65 y=-2.33 l=5.30 w=2.00 h=2.32 yaw=88.7 deg (dau xe huong +y theo capo thap)."
+1,L2,s04f21,66,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -1.16m cao/thap hon nen -1.81m (dz=+0.65m), cam09/cam05 thay xe xa; da doi ca hop z -0.409->-1.059, giu h=1.50."
+1,L2,s04f21,71,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -1.59m cao/thap hon nen -1.92m (dz=+0.33m), cam07 thay xe sau xe bac; da doi ca hop z -0.843->-1.173, giu h=1.50."
+1,L2,s04f23,94,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -0.88m cao/thap hon nen -1.90m (dz=+1.02m), cam05 thay khung lo lung, day hop ngang than xe SUV trang; da doi ca hop z -0.056->-1.075, giu h=1.65."
+1,L2,s04f26,109,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -1.19m cao/thap hon nen -1.54m (dz=+0.35m), cam09 thay xe; da doi ca hop z -0.434->-0.787, giu h=1.51."
+1,L2,s04f26,117,Car,BD,DC,2,E6,chinh,co,PL,"R-SEQ04-07: hop dat tai tam cam bien (d<0.5m, 597 diem la than xe ego), khong camera nao thay vat; xoa nhu L1/L3 da lam - de NA ghi quy tac xe ego vao guideline v1."
+1,L2,s04f28,129,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -1.38m cao/thap hon nen -1.69m (dz=+0.31m), cam01 thay xe; da doi ca hop z -0.609->-0.915, giu h=1.55."
+1,L2,s04f28,134,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -1.52m cao/thap hon nen -1.84m (dz=+0.32m), cam09 thay xe; da doi ca hop z -0.777->-1.098, giu h=1.49."
+1,L2,s04f28,141,Car,BD,DC,2,E7,chinh,co,PL,R-SEQ04-07: cam09 thay khung nam giua SUV den va BMW trang; doi tam x -1.229->0.000 (1.23m) thi khung om dung BMW trang.
+1,L2,s04f28,141,Car,BD,DC,2,E2,chinh,co,PL,"R-SEQ04-03: day -2.37m chim duoi nen -1.82m (dz=-0.54m), cam09 thay day hop duoi mat duong; da nang z -> -1.024."
+1,L3,s04f36,4462,Car,DC,MH,2,E1,nang,co,PL,R-SEQ04-02: cam01 thay duoi xe/den hau nhung truc +X quay nguoc 180 deg (yaw=90.3 deg so voi lan cung chieu ~270 deg); da xoay ve 270.3 deg.
+1,L3,s04f38,4468,Car,DC,MH,2,E1,nang,co,PL,R-SEQ04-02: cam05 thay den hau va bien so sau xe nhung truc +X quay nguoc 180 deg (yaw=270.8 deg so voi lan nguoc chieu ~90 deg); da xoay ve 90.8 deg.
+1,L3,s04f38,4468,Car,DC,MH,2,E8,nhe,co,T,R-SEQ04-05: cam05 cho thay xe bi lan can vang che mot phan than nhung occluded=0; da bat occluded=1.
 1,L3,s04f41,,Cyclist,DC,MH,2,E5,nang,co,T,"R-SEQ04-08: thieu Cyclist trong d<=30m tai x=-6.7,y=-14.7 (d=16.2m); cam03 thay ro nguoi doi mu bao hiem trang di sau xe do (r0 p9 bi xoa); da them hop moi id=4504 occluded=1."
-1,L3,s04f44,4493,Car,DC,MH,2,E2,chinh,co,PL,"R-SEQ04-03: day hop lo lung dz=+0.36m > 0.30m so voi mat duong quanh vat; da ha day hop cham mat duong."
+1,L3,s04f44,4493,Car,DC,MH,2,E2,chinh,co,PL,R-SEQ04-03: day hop lo lung dz=+0.36m > 0.30m so voi mat duong quanh vat; da ha day hop cham mat duong.

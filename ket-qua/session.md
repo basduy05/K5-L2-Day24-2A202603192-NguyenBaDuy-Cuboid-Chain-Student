@@ -38,3 +38,14 @@ Xem hướng dẫn upload và bảng phân công tại `ngay-24/sequence04.md`.
 ## Ghi chú L1 K1 (DC gom)
 
 - `snapshots/r1_L1_K1.csv` do BD sửa offline trên `r1_L1_T.csv` bằng LiDAR Data-VF, không xuất từ task 47 trên máy NA. Khác `_T` đúng 6 hộp khớp 6 dòng `da_sua=co` trong audit của BD. Task 47 cần được cập nhật 6 sửa này và xuất lại `r1_L1_K1.csv` trước lượt K2.
+
+## Ghi chú L2 K1 (DC)
+
+- `snapshots/r1_L2_K1.csv` do DC kiểm offline trên `r1_L2_T.csv` của BD bằng LiDAR Data-VF và chiếu hộp lên ảnh camera (calib `cam_to_velo` + méo Brown), không xuất từ task L2 trên máy BD. 130 → 127 hộp: xóa 4 (1 hộp ma, 3 hộp xe ego tại tâm cảm biến), sửa 12 (11 hạ/nâng đáy theo nền, #141 dời tâm 1,23 m sang BMW trắng), thêm 1 (xe van trắng s04f21, ID offline `DC-moi-1`). Chi phí sửa r1_T → K1: 9,5.
+- 18 dòng audit lượt 2 (`nguoi_kiem=DC`) đều `da_sua=co`. Hộp xe ego được xóa theo cách L1/L3 đã làm; cần NA chốt quy tắc này trong guideline v1.
+- BD cần áp bản này lên task L2 bằng `local/dong_bo_task.py --snapshot ket-qua/snapshots/r1_L2_K1.csv --apply --allow-delete`, rồi xuất lại `r1_L2_K1.csv` (ID server thay cho `DC-moi-1`) trước khi MH làm K2.
+
+## Ghi chú L1 K2 (DC)
+
+- DC kiểm `r1_L1_K1.csv` bằng camera và LiDAR: 11 hộp pre-label bị xóa còn ≥30 điểm đều là hàng rào, bụi cây hoặc tường trên ảnh, nên xóa đúng; không hộp nào lệch đáy quá 0,30 m; các hộp K1 đã sửa khớp vật trên ảnh. Không phát hiện lỗi mới, nên `r1_L1_K2.csv` giống `r1_L1_K1.csv` và audit lượt 3 của L1 không có dòng.
+- Ca chưa chắc: s04f05 vị trí pre-label #4121 (x=22,2 y=-12,6) có sedan tối sau lan can trên cam06, nhưng LiDAR chỉ thấy lan can cao khoảng 1,25 m, nên chưa thêm hộp.
