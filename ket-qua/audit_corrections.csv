@@ -1,0 +1,2 @@
+﻿round,lat,frame,box_id,ma_loi,old_source,new_source,reason
+1,L3,s04f38,4468,E8,T,PL,r0 p2 cùng xe và vị trí đã có occluded=0; T giữ nguyên thuộc tính

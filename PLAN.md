@@ -19,7 +19,7 @@ Quy định bài lab yêu cầu dùng **bí danh / mã vai** khi ghi nhật ký 
 
 ### Ma trận chuyền máy T → K1 → K2 (khớp `scripts/session.py`)
 
-Mỗi phần việc `L1–L4` nằm cố định trên **máy của Tác giả (T)** chạy CVAT local (`http://localhost:8080`). K1 rồi K2 **sang trực tiếp máy của T** để kiểm và xuất snapshot, không chuyển task sang máy khác.
+Theo bài gốc, mỗi phần việc nằm trên máy Tác giả. **Cập nhật theo yêu cầu NA ngày 10/12/2026:** nhóm làm từ xa, kiểm ngoại tuyến bằng snapshot và cùng Data-VF. Khi lưu trên bản CVAT local riêng, giữ nguyên đầu vào, xuất ID server thực của bản local và kèm bảng ánh xạ ID. Audit vẫn dùng ID của snapshot đầu vào đúng lượt. Không coi bản local là bằng chứng task trên máy tác giả đã được sửa. Xem `ket-qua/review_provenance.md` để xác định nguồn từng snapshot.
 
 | Phần việc | Tác giả (T) | Vòng 1: K1 → K2 | Vòng 2: K1 → K2 *(đổi chỗ K1/K2)* |
 | :---: | :---: | :---: | :---: |

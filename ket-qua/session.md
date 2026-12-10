@@ -54,3 +54,12 @@ Xem hướng dẫn upload và bảng phân công tại `ngay-24/sequence04.md`.
 - Ca còn chờ: #4171 lớp Truck sau bụi cây (s04f00); người lái xe máy sau lan can s04f13 (LiDAR chỉ thấy dải bụi cây trên dốc cỏ, không tách được người); nhóm người xa ở trạm xăng s04f05 (49–63 m).
 - NA áp 5 đề xuất lên task 47 qua API, đọc lại sau khi lưu rồi xuất `snapshots/r1_L1_K2.csv` (gói `r1_L1_K2_NA.zip`, SHA256 `d7684521…1e9a`): 97 → 101 hộp, sửa #4677 (x/y/z/h), thêm #4679 (người mũ đỏ, yaw π/2 do NA chọn), #4680, #4681 Truck, #4682 Car. DC đối chiếu: 96 hộp còn lại giữ nguyên, 4 hộp mới khớp đề xuất dưới 5 cm. Cả 5 dòng audit lượt 3 chuyển `da_sua=co`.
 - Chi phí sửa r0 → K2 của L1: 41,7 (giữ 50, sửa 27, xóa 14, thêm 24; tiết kiệm 58,7% so với vẽ từ đầu). Cờ script còn lại trên K2: #4679 ít điểm (bị MPV #4089 che, camera xác nhận) và ba cờ nền nhầm #4098, #4102, #4130.
+
+
+## Cập nhật bàn giao NA ngày 10/12/2026
+
+Theo yêu cầu kiểm ngoại tuyến của NA, K2 L3 được lưu trên bản CVAT local task54 và K1 L4 trên bản local task48; có snapshot ID server thật và bảng ánh xạ ID trong id_maps. Audit dùng ID đầu vào đúng lượt; chi tiết và 5 E5 L4 chưa sửa nằm trong review_provenance.md. Chưa sửa task35 trên máy DC hoặc task gốc trên máy MH.
+
+Đã thêm 24 dòng audit K2 L3 và 32 dòng K1 L4; tổng audit vòng1 hiện 125 dòng. K1 L4 sửa 27 dòng và giữ 5 E5 chờ định vị. Bổ sung checks.py có 6 luật, số đo 42/110 recall và 42/211 precision tối thiểu theo audit, cùng 5 CR chờ duyệt. NA xác nhận chưa có phê duyệt Coach; theo yêu cầu mới nhất chưa đưa guideline_v1.md vào hồ sơ chính thức. Đầu vào r0/T/K1 của các lượt trước giữ nguyên.
+
+Còn thiếu r1_L4_K2.csv và audit K2 L4 của BD. Vòng2/QC5 chưa thực hiện. Hạn nộp NA thông báo trong phiên làm việc là 23:50 ngày 10/12/2026, giờ Việt Nam.
