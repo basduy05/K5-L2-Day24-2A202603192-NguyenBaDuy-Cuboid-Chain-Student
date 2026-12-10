@@ -28,3 +28,13 @@ Frame bẫy do Coach chỉ định: chưa có thông tin. Chưa xác nhận đ�
 - CVAT tại `http://localhost:8080` chưa phản hồi ở lần kiểm tra chuẩn bị; chưa kiểm upload thực tế hoặc giao diện. Task mới do script tạo sẽ trống nhãn; PointPillars và snapshot r0 là bước tiếp theo.
 
 Xem hướng dẫn upload và bảng phân công tại `ngay-24/sequence04.md`.
+
+## Ghi chú L3 (DC)
+
+- Task CVAT trên máy DC: `DAY24-SEQ04-L3-DC`, task 35 / job 38. Pre-label PointPillars (cấu hình `best_config.json` Day 14 của DC): 69 hộp / 6 frame.
+- Lần xuất đầu tiên được chạy sau khi tác giả đã sửa, nên nội dung là bản tác giả (65 hộp, ID server 4429–4503). Tệp đó được đổi tên thành `snapshots/r1_L3_T.csv`; ID khớp đúng 65 hộp của task 35 tại thời điểm xuất.
+- Không còn bản xuất CVAT của trạng thái pre-label. `snapshots/r0_L3.csv` vì vậy là chính tệp CSV pre-label đã nạp vào task 35 (`prelabel.py push`), cùng hộp và tọa độ nhưng ID dạng `p1…p69` thay cho ID server. Chi phí sửa r0 → r1_T: 10,8 (giữ 57, sửa 1, xóa 11, thêm 7).
+
+## Ghi chú L1 K1 (DC gom)
+
+- `snapshots/r1_L1_K1.csv` do BD sửa offline trên `r1_L1_T.csv` bằng LiDAR Data-VF, không xuất từ task 47 trên máy NA. Khác `_T` đúng 6 hộp khớp 6 dòng `da_sua=co` trong audit của BD. Task 47 cần được cập nhật 6 sửa này và xuất lại `r1_L1_K1.csv` trước lượt K2.

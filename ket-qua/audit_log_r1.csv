@@ -1,0 +1,8 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s04f00,4171,Truck,NA,BD,2,E3,chinh,khong,T,"R-SEQ04-04/R-SEQ04-03: d=44.2m, w=2.82m vuot Bang 4.3 Truck (1.5-2.6), day=-1.454m thap hon g2=-0.834m va thieu diem nen g4; chuyen K2/NA doi chieu camera tren task 47."
+1,L1,s04f03,4098,Car,NA,BD,2,E2,chinh,co,PL,"R-SEQ04-03: day=-0.894m cao hon mat duong g4=-1.434m (dz=+0.540m, g2=-1.225m, 10 diem duoi day); ha day ve -1.180m, h=1.74m."
+1,L1,s04f03,4102,Car,NA,BD,2,E2,chinh,co,PL,"R-SEQ04-03: day=-0.894m cao hon mat duong g4=-1.250m (dz=+0.356m, g2=-1.102m, 12 diem duoi day); ha day ve -1.100m, h=1.78m."
+1,L1,s04f08,4130,Car,NA,BD,2,E2,chinh,co,PL,"R-SEQ04-03: giu nguyen tu r0, day=-1.751m cao hon mat duong g4=-2.170m (dz=+0.419m, g2=-2.108m); ha day ve -2.050m, h=1.83m."
+1,L1,s04f10,4181,Bus,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: dinh hop +0.971m cat mat 17 diem noc Bus (z den +1.08m); nang dinh len +1.100m (h=3.26m, giu day -2.158m)."
+1,L1,s04f10,4182,Car,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: l=5.34m va w=2.39m vuot Bang 4.3 Car (3.8-5.3, 1.7-2.1) trong khi cum 69 diem span u=4.30m v=2.02m; thu gon l=4.60m w=2.04m va can tam."
+1,L1,s04f13,4183,Car,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: h=2.25m vuot Bang 4.3 Car (1.4-2.1), dinh hop +0.400m du 0.11m tren noc xe p99=+0.287m; giam h ve 2.10m (z=-0.785m)."
