@@ -1,0 +1,3 @@
+﻿round,lat,stage,frame,box_id,ma_loi,luat,xu_ly,ghi_chu
+2,L3,K1,s04f36,4463,E8,R_OCCLUSION,chua_xac_minh_loi,"cam09/cam05 thấy mặt trước xe trắng; xe đen ở bên trái chưa cho thấy che rõ phần vật đích. Giữ occluded=0, không bật chỉ theo giao tia."
+2,L3,K1,s04f41,4485,E8,R_OCCLUSION,chua_xac_minh_loi,"cam03 thấy mặt sau xe trắng; SUV cạnh phải chưa che rõ phần xe đích. Giữ occluded=0, chưa đưa vào audit lỗi xác minh."
