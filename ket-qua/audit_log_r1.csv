@@ -6,3 +6,8 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s04f10,4181,Bus,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: dinh hop +0.971m cat mat 17 diem noc Bus (z den +1.08m); nang dinh len +1.100m (h=3.26m, giu day -2.158m)."
 1,L1,s04f10,4182,Car,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: l=5.34m va w=2.39m vuot Bang 4.3 Car (3.8-5.3, 1.7-2.1) trong khi cum 69 diem span u=4.30m v=2.02m; thu gon l=4.60m w=2.04m va can tam."
 1,L1,s04f13,4183,Car,NA,BD,2,E3,chinh,co,T,"R-SEQ04-04: h=2.25m vuot Bang 4.3 Car (1.4-2.1), dinh hop +0.400m du 0.11m tren noc xe p99=+0.287m; giam h ve 2.10m (z=-0.785m)."
+1,L3,s04f36,4462,Car,DC,MH,2,E1,nang,co,PL,"R-SEQ04-02: cam01 thay duoi xe/den hau nhung truc +X quay nguoc 180 deg (yaw=90.3 deg so voi lan cung chieu ~270 deg); da xoay ve 270.3 deg."
+1,L3,s04f38,4468,Car,DC,MH,2,E1,nang,co,PL,"R-SEQ04-02: cam05 thay den hau va bien so sau xe nhung truc +X quay nguoc 180 deg (yaw=270.8 deg so voi lan nguoc chieu ~90 deg); da xoay ve 90.8 deg."
+1,L3,s04f38,4468,Car,DC,MH,2,E8,nhe,co,T,"R-SEQ04-05: cam05 cho thay xe bi lan can vang che mot phan than nhung occluded=0; da bat occluded=1."
+1,L3,s04f41,,Cyclist,DC,MH,2,E5,nang,co,T,"R-SEQ04-08: thieu Cyclist trong d<=30m tai x=-6.7,y=-14.7 (d=16.2m); cam03 thay ro nguoi doi mu bao hiem trang di sau xe do (r0 p9 bi xoa); da them hop moi id=4504 occluded=1."
+1,L3,s04f44,4493,Car,DC,MH,2,E2,chinh,co,PL,"R-SEQ04-03: day hop lo lung dz=+0.36m > 0.30m so voi mat duong quanh vat; da ha day hop cham mat duong."
