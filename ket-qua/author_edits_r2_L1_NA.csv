@@ -1,0 +1,12 @@
+﻿round,lat,stage,tac_gia,frame,box_id,ma_loi,field,before,after,script_flag,ghi_chu
+2,L1,T,NA,s04f00,4092,E8,occluded,0,1,1,cam07: MPV 4089 che người đứng; cam01 xác nhận người thật. Tia tới hộp cũng bị 4089 chắn.
+2,L1,T,NA,s04f00,4169,E8,occluded,0,1,1,cam07: MPV 4089 che người ngồi; cam01 xác nhận tư thế ngồi. Tia tới hộp bị 4089 chắn.
+2,L1,T,NA,s04f03,4103,E8,occluded,0,1,1,cam03: xe trắng gần máy che một phần bên phải xe xanh xa hơn.
+2,L1,T,NA,s04f05,4109,E8,occluded,0,1,1,cam03: SUV/MPV gần máy ở bên phải che một phần xe trắng.
+2,L1,T,NA,s04f05,4112,E8,occluded,0,1,1,cam09/cam05: xe van trắng phía trước che một phần xe ở phía sau.
+2,L1,T,NA,s04f05,4117,E8,occluded,0,1,1,cam03: xe van xám phía trước che phần bên trái xe đen.
+2,L1,T,NA,s04f08,4126,E8,occluded,0,1,1,cam03: xe xám gần máy che một phần bên trái xe trắng.
+2,L1,T,NA,s04f08,4132,E8,occluded,0,1,1,cam09/cam08: xe van trắng gần máy che một phần xe xanh ở phía sau.
+2,L1,T,NA,s04f08,4137,E8,occluded,0,1,1,cam03: xe van gần máy che một phần bên phải xe trắng.
+2,L1,T,NA,s04f10,4146,E8,occluded,0,1,1,cam09/cam08: SUV đen gần máy che một phần đầu xe xanh.
+2,L1,T,NA,s04f10,4155,E8,occluded,0,1,1,cam09/cam08: xe van trắng gần máy che một phần xe xanh xa hơn.

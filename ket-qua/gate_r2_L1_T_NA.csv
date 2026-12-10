@@ -1,0 +1,17 @@
+﻿round,lat,stage,frame,box_id,ma_loi,luat,xu_ly,ghi_chu
+2,L1,T,s04f00,4092,E8,R_OCCLUSION,da_sua,cam07: MPV 4089 che người đứng; cam01 xác nhận người thật. Tia tới hộp cũng bị 4089 chắn.
+2,L1,T,s04f00,4169,E8,R_OCCLUSION,da_sua,cam07: MPV 4089 che người ngồi; cam01 xác nhận tư thế ngồi. Tia tới hộp bị 4089 chắn.
+2,L1,T,s04f00,4679,E6,R_PTS,giu_co_giai_trinh,0 điểm thân người do MPV che; camera xác minh người thật. Giữ hộp camera với sai số chiều sâu khoảng +/-1.3 m theo CR-04.
+2,L1,T,s04f03,4098,E2,R_DAY,co_nham,"Vòng nền 4 m lẫn đường thấp hơn sân trạm xăng; vòng 0.4 m có 29/25 điểm, lệch chỉ 0.092/0.090 m. Giữ hình học theo CR-01."
+2,L1,T,s04f03,4102,E2,R_DAY,co_nham,"Vòng nền 4 m lẫn đường thấp hơn sân trạm xăng; vòng 0.4 m có 29/25 điểm, lệch chỉ 0.092/0.090 m. Giữ hình học theo CR-01."
+2,L1,T,s04f03,4103,E8,R_OCCLUSION,da_sua,cam03: xe trắng gần máy che một phần bên phải xe xanh xa hơn.
+2,L1,T,s04f03,4107,E8,R_OCCLUSION,cho_phan_xu,4107: giao tia có vật 4104 chắn nhưng crop camera chưa đủ rõ che thực; phân biệt che bởi vật khác và vùng camera bị thân xe mang cảm biến chắn. Chưa bật thuộc tính.
+2,L1,T,s04f05,4109,E8,R_OCCLUSION,da_sua,cam03: SUV/MPV gần máy ở bên phải che một phần xe trắng.
+2,L1,T,s04f05,4112,E8,R_OCCLUSION,da_sua,cam09/cam05: xe van trắng phía trước che một phần xe ở phía sau.
+2,L1,T,s04f05,4117,E8,R_OCCLUSION,da_sua,cam03: xe van xám phía trước che phần bên trái xe đen.
+2,L1,T,s04f08,4126,E8,R_OCCLUSION,da_sua,cam03: xe xám gần máy che một phần bên trái xe trắng.
+2,L1,T,s04f08,4130,E2,R_DAY,cho_phan_xu,"Nền sát hộp chỉ có 2 điểm; không hạ hộp theo nền vòng 4 m. Giữ hình học, chuyển phân xử."
+2,L1,T,s04f08,4132,E8,R_OCCLUSION,da_sua,cam09/cam08: xe van trắng gần máy che một phần xe xanh ở phía sau.
+2,L1,T,s04f08,4137,E8,R_OCCLUSION,da_sua,cam03: xe van gần máy che một phần bên phải xe trắng.
+2,L1,T,s04f10,4146,E8,R_OCCLUSION,da_sua,cam09/cam08: SUV đen gần máy che một phần đầu xe xanh.
+2,L1,T,s04f10,4155,E8,R_OCCLUSION,da_sua,cam09/cam08: xe van trắng gần máy che một phần xe xanh xa hơn.

@@ -1,6 +1,6 @@
 # Guideline v1 — Day 24, sequence_04
 
-**Người duyệt nội bộ:** NA — Hoàng Nhật Anh, ngày 10/12/2026, theo quyết định trong phiên làm việc. **Phạm vi duyệt:** CR-01 đến CR-05 trong [cr_form.csv](cr_form.csv). Đây là bản nhóm đã duyệt nội bộ; **chưa có xác nhận phê duyệt của Coach**. Việc tạo tài liệu không xác nhận đã làm Vòng2 hoặc QC5.
+**Phê duyệt:** Labcoach, theo xác nhận của NA — Hoàng Nhật Anh trong phiên làm việc ngày 10/12/2026. **Phạm vi:** CR-01 đến CR-05 trong [cr_form.csv](cr_form.csv), được NA thông báo Labcoach đã xác nhận sau mốc duyệt nội bộ. Đây là căn cứ áp dụng v1 cho Vòng2. Hồ sơ ghi nguồn xác nhận từ NA, không có chữ ký/tài liệu trực tiếp của Coach kèm theo. Việc phê duyệt guideline không xác nhận đã hoàn tất Vòng2 hoặc QC5.
 
 ## Phạm vi và quy tắc
 
@@ -21,11 +21,11 @@ Dùng 24 frame L1–L4 trong schedule.csv; bán kính ngang `d = sqrt(x²+y²) �
 
 Giữ ngưỡng/mức của v0: E1 lệch trên 30° đến 90° là chinh, trên 90° là nang; E2 lệch đáy trên 0.30 m là chinh; E3 sai kích thước trên 15%/ngoài khoảng tham chiếu là chinh; E4 sai lớp là chinh, Pedestrian ↔ Cyclist là nang. E5 trong 30 m là nang, ngoài 30 đến 50 m là chinh. E6 hộp ma/trùng và E7 lệch tâm đã xác minh là chinh; E8 sai occluded là nhe. Cờ script chưa được đối chiếu không tự trở thành lỗi audit đã xác minh.
 
-Audit dùng round/lat/tac_gia/nguoi_kiem/luot đúng lịch; nguồn PL/T/K1 theo bằng chứng. Lượt2 lấy ID từ T, lượt3 lấy ID từ K1; E5 chưa có hộp để trống ID và mô tả vị trí. `da_sua=co` chỉ khi đã lưu đúng sửa. Bản local riêng phải kèm ánh xạ ID và nguồn task; xuất snapshot sau lưu. Vòng2 đổi K1/K2 theo schedule_r2.csv. Quy trình phê duyệt của Coach theo lab vẫn cần được xác nhận riêng.
+Audit dùng round/lat/tac_gia/nguoi_kiem/luot đúng lịch; nguồn PL/T/K1 theo bằng chứng. Lượt2 lấy ID từ T, lượt3 lấy ID từ K1; E5 chưa có hộp để trống ID và mô tả vị trí. `da_sua=co` chỉ khi đã lưu đúng sửa. Bản local riêng phải kèm ánh xạ ID và nguồn task; xuất snapshot sau lưu. Vòng2 đổi K1/K2 theo schedule_r2.csv. Không tự mở rộng phạm vi phê duyệt sang ca nhãn đang chờ phân xử.
 
 ## Changelog từ v0
 
-| de_xuat_id | Rule ID | Thay đổi đã được NA duyệt nội bộ | Bằng chứng Vòng1 |
+| de_xuat_id | Rule ID | Thay đổi Labcoach đã xác nhận qua NA | Bằng chứng Vòng1 |
 | --- | --- | --- | --- |
 | CR-01 | R-SEQ04-03 | Đo nền sát vật và tách các bề mặt; ghi bán kính/số điểm. Giữ ngưỡng E2. | s04f03/4098,4102: lệch nền vòng 4 m là 0.540/0.356 m nhưng vòng 0.4 m là 0.092/0.090 m. s04f08/4130 chỉ có 2 điểm nền sát, còn chờ. |
 | CR-02 | R-SEQ04-07 | Kiểm chéo cụm điểm của hộp mới ở hai camera khi có thể, phân biệt người và cột. | s04f05/4677 từng nằm trên cột, tâm được chuyển khoảng 3.97 m theo kiểm K2. |
