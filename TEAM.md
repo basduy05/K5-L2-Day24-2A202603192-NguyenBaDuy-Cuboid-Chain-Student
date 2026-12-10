@@ -32,4 +32,4 @@ Mỗi người ghi một việc đã làm và một thay đổi sẽ thử ở v
 - `NA`: *(điền việc đã làm ở vòng 1 và thay đổi sẽ thử ở vòng 2)*
 - `BD`: *(điền việc đã làm ở vòng 1 và thay đổi sẽ thử ở vòng 2)*
 - `DC`: *(điền việc đã làm ở vòng 1 và thay đổi sẽ thử ở vòng 2)*
-- `MH`: *(điền việc đã làm ở vòng 1 và thay đổi sẽ thử ở vòng 2)*
+- `MH`: Vòng 1 đã hoàn thành Tác giả L4 (`r0_L4.csv` 113 hộp -> `r1_L4_T.csv` 60 hộp, chi phí sửa 27.5, tiết kiệm 54.2%) và kiểm K1 cho L3 (`r1_L3_K1.csv`, phát hiện 5 lỗi: 2 E1 ngược đầu, 1 E5 Cyclist trong 30 m, 1 E2 đáy +0.36 m, 1 E8 occluded). Thay đổi thử ở vòng 2: chạy cổng QC (`checks.py`) và kiểm góc Side/Top bắt buộc trước khi xuất snapshot để giảm tỷ lệ lỗi đáy E2 của L4 từ 5/58 hộp (0.86 lỗi/10 hộp) xuống 0 và giữ 0 ca ngược đầu E1.

@@ -29,3 +29,9 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L3,s04f38,4468,Car,DC,MH,2,E8,nhe,co,T,R-SEQ04-05: cam05 cho thay xe bi lan can vang che mot phan than nhung occluded=0; da bat occluded=1.
 1,L3,s04f41,,Cyclist,DC,MH,2,E5,nang,co,T,"R-SEQ04-08: thieu Cyclist trong d<=30m tai x=-6.7,y=-14.7 (d=16.2m); cam03 thay ro nguoi doi mu bao hiem trang di sau xe do (r0 p9 bi xoa); da them hop moi id=4504 occluded=1."
 1,L3,s04f44,4493,Car,DC,MH,2,E2,chinh,co,PL,R-SEQ04-03: day hop lo lung dz=+0.36m > 0.30m so voi mat duong quanh vat; da ha day hop cham mat duong.
+1,L2,s04f18,38,Car,BD,MH,3,E1,nang,co,PL,"R-SEQ04-02: cam05 thay dau xe bac sau lan can huong sang trai (lan nguoc chieu ~90 deg) nhung truc +X quay nguoc 180 deg ve duoi xe (yaw=270.3 deg); da xoay ve 90.3 deg va bat occluded=1."
+1,L2,s04f18,40,Car,BD,MH,3,E1,nang,co,PL,"R-SEQ04-02: cam01 thay den hau/duoi xe bac di cung chieu nhung truc +X quay nguoc 180 deg ve phia sau (yaw=88.9 deg); da xoay ve 268.9 deg."
+1,L2,s04f21,64,Car,BD,MH,3,E2,chinh,co,PL,"R-SEQ04-03: day hop chim duoi mat duong dz=-0.64m (vuot nguong 0.30m); da nang z de day hop cham mat duong quanh vat."
+1,L2,s04f26,120,Cyclist,BD,MH,3,E1,nang,co,PL,"R-SEQ04-02: cam08 (camera sau) thay dau xe may trang tien cung chieu ego (~270 deg) nhung truc +X quay nguoc 180 deg (yaw=93.8 deg); da xoay ve 273.8 deg."
+1,L2,s04f28,139,Cyclist,BD,MH,3,E1,nang,co,PL,"R-SEQ04-02: cam08 thay dau xe may trang tien cung chieu ego (~270 deg) nhung truc +X quay nguoc 180 deg (yaw=84.3 deg); da xoay ve 264.3 deg."
+1,L2,s04f28,141,Car,BD,MH,3,E8,nhe,co,K1,"R-SEQ04-05: sau khi K1 doi tam sang BMW trang bi SUV den che (chi con 2 diem LiDAR) nhung occluded=0; da bat occluded=1."
