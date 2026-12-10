@@ -68,3 +68,8 @@ Còn thiếu r1_L4_K2.csv và audit K2 L4 của BD. Vòng2/QC5 chưa thực hi�
 ## Bổ sung K2 L4 trước hạn 23:50
 
 Theo yêu cầu NA, đã thực hiện hỗ trợ vai BD kiểm K2 L4 trên bản CVAT local task48: xem 57 hộp trong 50 m và quét 42 camera/frame; sửa E8 cho 4190/4201 và thêm Cyclist 4749 ở s04f56. Xuất r1_L4_K2.csv với 60 hộp, audit K2 7 dòng (3 co, 4 E5 khong). Bản K1 59 hộp giữ nguyên. Audit tổng 132 dòng; script_eval chạy lại cho recall 43/112 và precision tối thiểu 43/211. Bốn E5 còn chờ tâm 3D, các ca tư thế/đáy chưa rõ chuyển Coach phân xử. Không xác nhận Duy trực tiếp kiểm hoặc task máy MH đã được sửa. Đã đủ cấu trúc snapshot vòng1; chưa phải nghiệm thu nhãn đúng hoàn toàn. Chưa có CR được Coach duyệt, chưa thực hiện Vòng2/QC5.
+
+
+## Quyet dinh guideline v1
+
+NA yeu cau duyet ngay CR-01..CR-05 va tao guideline_v1.md. Da ghi duyet noi bo nhom, nguoi duyet NA; chua co xac nhan Coach. V1 co changelog dung ma CR; khong tu dong dong ca cho, khong thay doi snapshot Vong1 hoac xac nhan da lam Vong2/QC5.
