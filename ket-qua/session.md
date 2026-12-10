@@ -92,9 +92,9 @@ Audit vòng1 gộp 132 dòng, kiểm lại bằng bộ gom: 132/132 đủ mã l�
 - Đầu vào: `r1_L3_K2.csv` (66 hộp, ID task54 máy NA) đổi về ID task35 bằng `id_maps/r1_L3_K2.csv`; khác K1 đúng 24 cờ occluded. Đã đối chiếu DB task35 trước khi làm: khớp K1 66/66.
 - Quét theo guideline v1: chạy `checks.py` (6 luật), soát cụm LiDAR ngoài hộp trong 50 m và chiếu hộp lên 7 camera ở 6 frame.
 - Thêm 2 Cyclist (R-SEQ04-01, R-SEQ04-08):
-  - s04f36 `DC-r2-1` tại (14.18;0.86), người đi xe máy làn ngược sau lan can, 170 điểm, d=14.2 m, occluded=1;
-  - s04f38 `DC-r2-2` tại (-6.18;-13.30), người đi xe máy sau xe đỏ, 56 điểm thấy được, d=14.6 m, occluded=1. Cùng quỹ đạo với 4461 (s04f36) và 4504 (s04f41); frame giữa bị thiếu hộp. Tâm dọc trục được đẩy 0.25 m ra phía trước so với cụm điểm vì LiDAR chỉ thấy đuôi xe.
+  - s04f36 4505 tại (14.18;0.86), người đi xe máy làn ngược sau lan can, 170 điểm, d=14.2 m, occluded=1;
+  - s04f38 4506 tại (-6.18;-13.30), người đi xe máy sau xe đỏ, 56 điểm thấy được, d=14.6 m, occluded=1. Cùng quỹ đạo với 4461 (s04f36) và 4504 (s04f41); frame giữa bị thiếu hộp. Tâm dọc trục được đẩy 0.25 m ra phía trước so với cụm điểm vì LiDAR chỉ thấy đuôi xe.
 - Đã xem lại và giữ nguyên:
   - các hộp pre-label bị xóa ở s04f36 (p9, p15 nằm trên lan can/đã có 4500; p13 là điểm phía sau xe 4452 cùng tia nhìn) và s04f41/s04f44 (đã thay bằng Cyclist 4504/4496);
   - 2 cờ R_OCCLUSION của `checks.py` (4463 s04f36, 4485 s04f41): camera thấy rõ thân xe, không bị che → giữ occluded=0, ghi là cờ nhầm.
-- Kết quả `snapshots/r2_L3_T.csv`: 68 hộp; chi phí r0 → r2_T = 18.8 (tiết kiệm 72.4%). Hai hộp mới mang ID tạm `DC-r2-*` vì chưa ghi lên task35; sau khi đồng bộ bằng `local/dong_bo_task.py --apply` phải xuất lại snapshot để có ID server. Lượt K1 (NA) lấy box_id từ file này.
+- Kết quả `snapshots/r2_L3_T.csv`: 68 hộp; chi phí r0 → r2_T = 18.8 (tiết kiệm 72.4%). DC đã ghi lên task35 bằng `local/dong_bo_task.py --apply` (24 occluded, 2 hộp mới); đọc lại DB task35 khớp snapshot 68/68, hai hộp mới nhận ID server 4505/4506. Lượt K1 (NA) lấy box_id từ file này.
