@@ -1,0 +1,5 @@
+round,lat,stage,frame,box_id,ma_loi,luat,xu_ly,ghi_chu
+2,L1,K2,s04f00,4679,E6,R_PTS,giu_co_giai_trinh,"CR-04: nguoi mu do xac minh tren camera, 0 diem than nguoi, giu theo gate_r2_L1_T_NA.csv."
+2,L1,K2,s04f03,4098,E2,R_DAY,giu_co_giai_trinh,"CR-01: do nen sat vong 0.4m lech 0.092m (29 diem), khong tu ha theo co vong 4m."
+2,L1,K2,s04f03,4102,E2,R_DAY,giu_co_giai_trinh,"CR-01: do nen sat vong 0.4m lech 0.090m (25 diem), khong tu ha theo co vong 4m."
+2,L1,K2,s04f08,4130,E2,R_DAY,cho_phan_xu,"CR-01: vong 0.4m lech 0.045m nhung chi co 2 diem nen, giu cho phan xu."

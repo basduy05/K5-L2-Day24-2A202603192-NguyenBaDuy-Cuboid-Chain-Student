@@ -1,0 +1,11 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s04f00,QF-01,khong_thieu,,,,,R-SEQ04-08,Quet 7 camera va LiDAR trong 50m; 102 hop r2_L1_K2 phu du vat the chinh.,MH,,Khong phat hien E5 moi trong 50m.
+L1,s04f13,QF-02,khong_thieu,,,,,R-SEQ04-08,Quet 7 camera; Cyclist sau lan can da duoc dong o K1 DC (id=4879).,MH,,Khong phat hien E5 moi trong 50m.
+L2,s04f15,QF-03,khong_thieu,,,,,R-SEQ04-08,Quet 7 camera va BEV; 2 ca nguoc dau E1 (4761/4764) da sua o K1 MH.,MH,,Khong phat hien E5 moi trong 50m.
+L2,s04f28,QF-04,khong_thieu,,,,,R-SEQ04-08,"Quet 7 camera; ca 4876 giu cho_phan_xu LOW_VISIBILITY, khong co E5 moi.",MH,,Khong phat hien E5 moi trong 50m.
+L3,s04f36,QF-05,khong_thieu,,,,,R-SEQ04-08,Quet 7 camera va LiDAR trong 50m; 67 hop trong 50m phu du vat the.,MH,,Khong phat hien E5 moi trong 50m.
+L3,s04f41,QF-06,khong_thieu,,,,,R-SEQ04-08,Quet 7 camera; Cyclist d=16.2m da duoc them tu Vong 1 va dong bo Vong 2.,MH,,Khong phat hien E5 moi trong 50m.
+L4,s04f54,QF-07,thieu_vat,Pedestrian,<=30,E5,nang,R-SEQ04-08,NA-QC-01: cam08/cam09 thay ro nguoi ao phan quang/mu vang truoc hang rao cong truong trong d<=30m nhung chua co hop.,MH,Coach,E5 nang da xac minh vat that tren camera (chua chot tam 3D); kich hoat Rework theo luat QC5.
+L4,s04f56,QF-08,thieu_vat,Pedestrian,30-50,E5,chinh,R-SEQ04-08,NA-QC-02: cam08/cam09 xac nhan nguoi ao/mu vang phia sau trong 30-50m chua co hop.,MH,Coach,"Diem ROI lan hang rao, chua chot tam 3D."
+L4,s04f59,QF-09,thieu_vat,Pedestrian,30-50,E5,chinh,R-SEQ04-08,NA-QC-03: cam03/cam01 thay cong nhan ben trai gan xe day trong 30-50m chua co hop.,MH,Coach,Chua tach duoc tam nguoi khoi xe day/nen.
+L4,s04f59,QF-10,thieu_vat,Pedestrian,30-50,E5,chinh,R-SEQ04-08,NA-QC-04: cam03/cam01 thay nguoi thu hai sau/ben phai xe day trong 30-50m chua co hop.,MH,Coach,"Phan duoi bi che, chua chot tam 3D rieng."

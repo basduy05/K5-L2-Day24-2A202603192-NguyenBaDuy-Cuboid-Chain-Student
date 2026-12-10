@@ -51,3 +51,11 @@ Sau mốc vòng 1 ở trên, NA đã thông báo Labcoach xác nhận CR-01..05.
 L4 K1/BD và K2/NA được hỗ trợ trong cùng phiên, không coi là hai lượt kiểm độc lập của hai người. K2 L1 để BD tự thực hiện khi có K1 DC theo yêu cầu mới nhất của NA. Không sửa task trên máy DC/MH/BD hoặc tạo bản K2 còn thiếu bằng đổi tên tệp. Bốn E5 và các ca LOW_VISIBILITY chưa tự đóng khi guideline được duyệt.
 
 Phần NA chuẩn bị cho bước cuối: member_report_v1.md, na_report_evidence.json, qc_notes_NA.md và handoff_NA_to_MH.md. Chưa khóa đủ4 K2 để QC5, chưa có số Gold và chưa có kết luận Release. NA đã thông báo nộp bài trên LMS; đây là ghi nhận lời NA, chưa kiểm tra biên nhận hoặc xác nhận bản cập nhật sau đó đã được chấm.
+
+## Cập nhật cuối Vòng 2 và QC 5 (11/12/2026 — phiên MH)
+
+- **L4 T vòng 2 (`snapshots/r2_L4_T.csv`):** Do `MH` thực hiện từ `r1_L4_K2.csv` theo `guideline_v1.md`, sửa thêm 1 ca ngược đầu `E1` (`s04f56`, `id=4228`) sau khi xác minh trên `cam01` và chạy cổng QC `checks.py` (còn 1 cờ nền `4241` giữ theo `CR-01`).
+- **L2 K1 vòng 2 (`snapshots/r2_L2_K1.csv`, `audit_r2_L2_K1_MH.csv`, `gate_r2_L2_K1_MH.csv`):** Do `MH` thực hiện từ `r2_L2_T.csv`; xác minh camera `cam01`/`cam08` và sửa 2 ca ngược đầu `E1` nguồn `PL` (`s04f15` `id=4761` và `id=4764`).
+- **L3 K2 vòng 2 (`snapshots/r2_L3_K2.csv`, `audit_r2_L3_K2_MH.csv`, `gate_r2_L3_K2_MH.csv`):** Do `MH` thực hiện từ `r2_L3_K1.csv`; đối chiếu LiDAR và `checks.py`, 0 lỗi mới xác minh.
+- **Hỗ trợ hoàn tất L1 K2 (`r2_L1_K2.csv`, vai `BD`) và L2 K2 (`r2_L2_K2.csv`, vai `DC`):** Thực hiện trên máy `MH` sau khi cả `BD` và `DC` đồng ý để kịp khóa bộ v1 và nghiệm thu QC 5; giữ nguyên toàn bộ ID server từ đầu vào K1, đối chiếu toàn bộ cờ `checks.py` trong `gate_r2_L1_K2_BD.csv` và `gate_r2_L2_K2_DC.csv`. Ghi nhận minh bạch đây là lượt kiểm hỗ trợ, không mạo danh kiểm độc lập trên máy riêng.
+- **Gom `audit_log_r2.csv` và nghiệm thu QC 5 (`qc5.csv`, `qc5-frames.csv`, `decision.md`, `gold_report.md`, `present.pdf`):** Do `MH` tổng hợp trên bộ 4 snapshot `r2_L*_K2.csv` đã khóa.

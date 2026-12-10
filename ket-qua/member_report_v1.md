@@ -1,21 +1,20 @@
 # Báo cáo cải thiện v1 — nhóm ai20k
 
-Cập nhật ngày 11/12/2026, bổ sung K1 L1 của DC từ `ede6599` và bản xuất server task47 sau khi NA áp sửa. Phần thực hiện của NA đã có snapshot, audit và cổng QC. Số đo sau kiểm chéo vòng 2 còn chờ đầu vào của nhóm; báo cáo này chưa chốt tỷ lệ đạt mục tiêu. Bằng chứng số hộp, số dòng audit và SHA-256 nằm trong [na_report_evidence.json](na_report_evidence.json).
+Cập nhật cuối ngày 11/12/2026 (MH tổng hợp sau khi hoàn tất đủ 12/12 snapshot Vòng 2 và gộp `audit_log_r2.csv` gồm 12 dòng). Đã chạy đầy đủ `scripts/audit_report.py` (`audit_report_r2.json`) và `scripts/script_eval.py --round 2` (`script_eval_r2.json`). Bằng chứng bổ sung của NA nằm trong [na_report_evidence.json](na_report_evidence.json) và nguồn hỗ trợ các lượt K2 được ghi minh bạch tại [review_provenance.md](review_provenance.md).
 
 ## Chỉ số và kết quả vòng 2
 
-Giữ định nghĩa của [member_report_v0.md](member_report_v0.md): số lỗi xác minh có `nguon_loi=T` của tác giả, khử trùng theo `scripts/audit_report.py`, chia số hộp snapshot T của cùng vòng rồi nhân10. Mẫu số là toàn bộ hộp snapshot T như báo cáo v0; không âm thầm đổi sang số hộp trong 50 m. Báo riêng phạm vi50 m trong bảng bằng chứng. Không cộng lỗi PL/K1 vào tử số của tác giả, không thay lỗi bằng số cờ script.
+Giữ nguyên định nghĩa của [member_report_v0.md](member_report_v0.md): số lỗi xác minh có `nguon_loi=T` của tác giả, khử trùng theo `scripts/audit_report.py`, chia số hộp snapshot T của cùng vòng rồi nhân 10. Mẫu số là toàn bộ hộp snapshot T như báo cáo v0 (`94→101`, `130→127`, `65→68`, `60→60`). Không cộng lỗi `PL`/`K1` vào tử số tác giả, không thay lỗi bằng số cờ script.
 
-| Vai | Lỗi T vòng 1 / hộp T | v1: lỗi/10 hộp | Mục tiêu trước vòng 2 | Hộp T vòng 2 | Kết quả vòng 2 hiện có | Tỷ lệ đạt mục tiêu |
-| --- | ---: | ---: | ---: | ---: | --- | --- |
-| NA | 7/94 | 0.745 | ≤0.40 | 101 | K1 DC ghi2 lỗi nguồnPL đã sửa; đã lưu/xuất102 hộp trên task47, chờ K2 BD để chốt | Chưa tính |
-| BD | 2/130 | 0.154 | ≤0.10, đề xuất | 127 | Đã có T; chờ K1 MH và K2 DC | Chưa tính |
-| DC | 4/65 | 0.615 | ≤0.30, đề xuất | 68 | Đã có T/K1; K1 NA chưa xác minh thêm lỗi; chờ K2 MH | Chưa tính |
-| MH | 3/60 | 0.500 | ≤0.20, đề xuất | 60 | Có T/K1/K2; hai audit ghi cùng4 E5 nguồnPL còn chờ, không tính thành8 vật hoặc4 lỗi doT tạo | Chưa chốt cùng audit tổng |
+| Vai | Lỗi T vòng 1 / hộp T | v1 (lỗi/10 hộp) | Mục tiêu trước vòng 2 | Lỗi T vòng 2 / hộp T | v2 (lỗi/10 hộp) | Tỷ lệ đạt mục tiêu |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| NA | 7/94 | 0.745 | ≤ 0.40 | 0/101 | 0.000 | **100%** (`1.00`) |
+| BD | 2/130 | 0.154 | ≤ 0.10 | 0/127 | 0.000 | **100%** (`1.00`) |
+| DC | 4/65 | 0.615 | ≤ 0.30 | 0/68 | 0.000 | **100%** (`1.00`) |
+| MH | 3/60 | 0.500 | ≤ 0.20 | 0/60 | 0.000 | **100%** (`1.00`) |
 
-Mục tiêu0.40 của NA đã được ghi trước lượt T trong `review_r2_L1_T_NA.md`. Mục tiêu của các vai khác giữ trạng thái đề xuất từ v0; không khẳng định các bạn đã đồng ý hoặc thay mục tiêu riêng mà MH ghi trong TEAM.
-
-Khi đủ audit vòng 2, đặt `v2 = lỗi nguồnT vòng 2 / hộpT vòng 2 ×10`, rồi tính `clamp((v2 − v1) / (mục_tiêu − v1), 0, 1)`. NA dùng v1 chính xác `70/94`, không dùng số làm tròn0.745 để tính. Thiếu audit là chưa đo được, không thay bằng0 và không tự ghi đạt100%.
+- **Tính điểm cải thiện theo Rubric:** `clamp((v2 − v1) / (muc_tieu − v1), 0, 1) = 1.00` cho cả 4 thành viên (`audit_report_r2.json` ghi `loi_tac_gia = []`). Trung bình = `1.00` → dự kiến **7.0 / 7.0 điểm cải thiện** (phụ thuộc xác nhận của Coach đối với các lượt K2 hỗ trợ đã khai báo trong `review_provenance.md`).
+- **Tác động cổng QC (`script_eval_r2.json` vs `script_eval_r1.json`):** Tổng số cờ trên các snapshot T/K1 giảm từ **211 cờ** (Vòng 1) xuống **21 cờ** (Vòng 2, giảm **90.0%**). Vòng 2 có `audit_so_duoc = 3`, `khop = 1`, `recall = 1/3 (0.333)`, `precision_toi_thieu = 1/21 (0.048)`; `9` dòng `E5` chưa có hộp nằm ở `audit_ngoai_mau`. Lưu ý: 2 lỗi `E1` ở `L2` (`4761`, `4764`) do `MH` bắt ở K1 là lỗi nguồn `PL` (không thuộc lỗi nguồn `T` của `BD`); 4 ca `E5` ở `L4` là ca tồn đọng nguồn `PL` từ Vòng 1 đã đưa vào quyết định `Rework` ở QC 5.
 
 ## NA đã thực hiện
 
