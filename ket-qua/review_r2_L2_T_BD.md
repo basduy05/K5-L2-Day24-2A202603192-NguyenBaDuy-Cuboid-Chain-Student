@@ -4,7 +4,7 @@ Thực hiện hỗ trợ vai BD theo yêu cầu NA trong phiên làm việc trê
 
 Đầu vào là `r1_L2_K2.csv`, 127 hộp trong 50 m, gồm 121 Car, 5 Cyclist và 1 Truck. Đã tạo bản sao riêng CVAT local task55/job55, nhập đủ 6 frame/42 ảnh camera và 127 hộp. Task nguồn trên máy Duy không bị sửa. ID đầu vào `DC-moi-1` được ánh xạ sang ID server thật như mọi hộp khác trong [id_maps/r2_L2_T.csv](id_maps/r2_L2_T.csv).
 
-Đã dựng 127 bộ camera/Top/Side/Front, xem 34 cảnh báo và quét overview đủ 7 camera của 6 frame. Đây là lượt tác giả, chưa thay thế K1/K2 hoặc QC5.
+Đã dựng 127 bộ camera/Top/Side/Front, xem 34 cảnh báo và quét overview đủ 7 camera của 6 frame. Đây là lượt tác giả, chưa thay thế K1/K2 hoặc QC 5.
 
 ## Sửa và xuất bản T
 
@@ -26,3 +26,7 @@ SHA-256 bản T: `05a98661dffe855c623960604ff11795d07d0a528c82d4f766f0425e28720b
 Sau sửa còn 3 cờ thô: 2 R_PTS và 1 R_OCCLUSION ở ba ca trên. Số cờ còn lại không phải số lỗi đã xác minh hoặc accuracy.
 
 MH nhận đúng `r2_L2_T.csv` để kiểm K1: round=2, lat=L2, tac_gia=BD, nguoi_kiem=MH, luot=2; box_id lấy từ bản T mới, không dùng ID cũ trước ánh xạ. Lưu/xuất `r2_L2_K1.csv` kèm audit vòng2 có `co_bi_script_co=1/0`. Sau đó DC kiểm lượt3 trên bản K1 để xuất `r2_L2_K2.csv`. Lượt T không tạo audit lượt2/3 thay hai người kiểm.
+
+## Đồng bộ hồ sơ ngày11/12/2026
+
+Đã có K1 MH (sửa2 E1 nguồnPL ở 4761/4764) và K2 L2 được MH hỗ trợ theo provenance,127 hộp. K2 giữ nhãn K1, ca4876 còn chờ; không còn thiếu snapshot L2.

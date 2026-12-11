@@ -1,47 +1,43 @@
-# Báo cáo cải thiện v1 — nhóm ai20k
+# Báo cáo cải thiện v1 - nhóm ai20k
 
-Cập nhật cuối ngày 11/12/2026 (MH tổng hợp sau khi hoàn tất đủ 12/12 snapshot Vòng 2 và gộp `audit_log_r2.csv` gồm 12 dòng). Đã chạy đầy đủ `scripts/audit_report.py` (`audit_report_r2.json`) và `scripts/script_eval.py --round 2` (`script_eval_r2.json`). Bằng chứng bổ sung của NA nằm trong [na_report_evidence.json](na_report_evidence.json) và nguồn hỗ trợ các lượt K2 được ghi minh bạch tại [review_provenance.md](review_provenance.md).
+Cập nhật ngày 11/12/2026 theo bộ bài tại commit `7fb8a37`: đủ 12/12 snapshot vòng 2 và audit tổng 12 dòng. Các phép đếm, mẫu số, tỷ lệ và hash đầu vào được tính lại trong [na_report_evidence.json](na_report_evidence.json). Đã có số liệu sau kiểm chéo; kết quả nghiệm thu lô vẫn là **Rework**.
 
 ## Chỉ số và kết quả vòng 2
 
-Giữ nguyên định nghĩa của [member_report_v0.md](member_report_v0.md): số lỗi xác minh có `nguon_loi=T` của tác giả, khử trùng theo `scripts/audit_report.py`, chia số hộp snapshot T của cùng vòng rồi nhân 10. Mẫu số là toàn bộ hộp snapshot T như báo cáo v0 (`94→101`, `130→127`, `65→68`, `60→60`). Không cộng lỗi `PL`/`K1` vào tử số tác giả, không thay lỗi bằng số cờ script.
+Giữ định nghĩa của member_report_v0.md: lỗi xác minh có `nguon_loi=T` của tác giả, khử trùng theo `scripts/audit_report.py`, chia số hộp snapshot T của cùng vòng rồi nhân 10. Mẫu số là toàn bộ hộp T, không đổi sang số hộp trong 50 m. Lỗi PL/K1 không cộng vào tử số này; cờ script không tự trở thành lỗi. Đây không phải tỷ lệ hộp đúng hoặc accuracy.
 
-| Vai | Lỗi T vòng 1 / hộp T | v1 (lỗi/10 hộp) | Mục tiêu trước vòng 2 | Lỗi T vòng 2 / hộp T | v2 (lỗi/10 hộp) | Tỷ lệ đạt mục tiêu |
+| Vai | Lỗi T vòng 1 / hộp T | Lỗi/10 hộp vòng 1 | Mục tiêu | Lỗi T vòng 2 / hộp T | Lỗi/10 hộp vòng 2 | Mức đạt theo audit |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| NA | 7/94 | 0.745 | ≤ 0.40 | 0/101 | 0.000 | **100%** (`1.00`) |
-| BD | 2/130 | 0.154 | ≤ 0.10 | 0/127 | 0.000 | **100%** (`1.00`) |
-| DC | 4/65 | 0.615 | ≤ 0.30 | 0/68 | 0.000 | **100%** (`1.00`) |
-| MH | 3/60 | 0.500 | ≤ 0.20 | 0/60 | 0.000 | **100%** (`1.00`) |
+| NA | 7/94 | 0.745 | ≤0.40 | 0/101 | 0.000 | 100% |
+| BD | 2/130 | 0.154 | ≤0.10, đề xuất | 0/127 | 0.000 | 100% nếu chốt mục tiêu này |
+| DC | 4/65 | 0.615 | ≤0.30, đề xuất | 0/68 | 0.000 | 100% nếu chốt mục tiêu này |
+| MH | 3/60 | 0.500 | ≤0.20, đề xuất | 0/60 | 0.000 | 100% nếu chốt mục tiêu này |
 
-- **Tính điểm cải thiện theo Rubric:** `clamp((v2 − v1) / (muc_tieu − v1), 0, 1) = 1.00` cho cả 4 thành viên (`audit_report_r2.json` ghi `loi_tac_gia = []`). Trung bình = `1.00` → dự kiến **7.0 / 7.0 điểm cải thiện** (phụ thuộc xác nhận của Coach đối với các lượt K2 hỗ trợ đã khai báo trong `review_provenance.md`).
-- **Tác động cổng QC (`script_eval_r2.json` vs `script_eval_r1.json`):** Tổng số cờ trên các snapshot T/K1 giảm từ **211 cờ** (Vòng 1) xuống **21 cờ** (Vòng 2, giảm **90.0%**). Vòng 2 có `audit_so_duoc = 3`, `khop = 1`, `recall = 1/3 (0.333)`, `precision_toi_thieu = 1/21 (0.048)`; `9` dòng `E5` chưa có hộp nằm ở `audit_ngoai_mau`. Lưu ý: 2 lỗi `E1` ở `L2` (`4761`, `4764`) do `MH` bắt ở K1 là lỗi nguồn `PL` (không thuộc lỗi nguồn `T` của `BD`); 4 ca `E5` ở `L4` là ca tồn đọng nguồn `PL` từ Vòng 1 đã đưa vào quyết định `Rework` ở QC 5.
+NA đã ghi mục tiêu 0.40 trước lượt T trong review_r2_L1_T_NA.md. Ba mục tiêu còn lại giữ trạng thái đề xuất từ báo cáo v0; chưa có căn cứ xác nhận từng bạn chốt các mục tiêu đó. Mục tiêu riêng MH ghi trong TEAM dùng chỉ số E2 khác, không tự coi là cùng định nghĩa ở bảng này.
 
-## NA đã thực hiện
+Công thức: `clamp((v2 - v1) / (muc_tieu - v1), 0, 1)`, dùng số chưa làm tròn. NA: v1=70/94, v2=0, mục tiêu=0.40 nên mức đạt=1.00. `audit_report_r2.json` không ghi lỗi nguồn T ở cả bốn vai; điều đó không chứng minh lô không còn lỗi. Không tự chốt điểm 7/7: Coach còn xác nhận mục tiêu, phương thức kiểm hỗ trợ và kết quả bài.
 
-| Vai/lượt | Snapshot | Tổng hộp / trong 50 m | Kết quả thực tế |
+## Phần NA đã hoàn tất trong hồ sơ
+
+| Vai/lượt | Snapshot | Tổng hộp / trong 50 m | Kết quả |
 | --- | --- | ---: | --- |
-| T L1, task47 | r2_L1_T.csv | 101/101 | Đối chiếu camera và sửa11 occluded; giữ lớp/hình học của101 hộp và toàn bộ dữ liệu của90 hộp không sửa. Cờ giảm16→5. |
-| K1 L3, task54 local | r2_L3_K1.csv | 68/67 | Đồng bộ đúng2 hộp mới của DC trước kiểm; không phát hiện thêm lỗi chắc chắn để sửa. Audit đủ14 cột, chỉ có tiêu đề. Kèm ánh xạ ID nguồn DC→local. |
-| K2 L4, task48 local | r2_L4_K2.csv | 60/58 | Đối chiếu đầu vào K1; giữ nhãn, ghi4 E5 nguồnPL chưa chốt tâm 3D và1 cờ nền chờ phân xử. |
+| T L1, task47 | r2_L1_T.csv | 101/101 | Sửa 11 occluded sau đối chiếu camera; giữ lớp/hình học. Cờ 16→5; 90 hộp không sửa. |
+| K1 L3, task54 local | r2_L3_K1.csv | 68/67 | Đồng bộ 2 hộp DC thêm trước kiểm; chưa có lỗi mới chắc chắn. Audit chỉ tiêu đề; có ánh xạ ID. MH đã xuất K2 cùng 68 hộp. |
+| K2 L4, task48 local | r2_L4_K2.csv | 60/58 | Ghi 4 E5 nguồn PL chưa sửa và cờ nền 4241 chờ phân xử. Các ca được chuyển sang QC 5/Rework. |
+| Áp sửa K1 DC trên L1 | r2_L1_K1.csv | 102/102 | Lưu occluded 4107 và thêm Cyclist 4879 trên task47; đã đọc lại API, giữ T gốc. K2 L1 đã có, giữ nguyên dữ liệu K1. |
 
-Mỗi phần có6 frame. Các lượt trên được hỗ trợ trong phiên làm việc trên máy NA. L4 K1 hỗ trợ vaiBD và K2 NA dùng cùng phiên, không coi đó là hai lượt kiểm độc lập của hai người. Không xác nhận task trên máy DC/MH đã được sửa; snapshot dùng ID server local thật và bảng ánh xạ đi kèm.
+Mỗi phần có 6 frame. Các lượt local trên máy NA được hỗ trợ trong phiên làm việc, không xác nhận đã sửa task trên máy DC/MH. L4 K1 hỗ trợ vai BD và K2 NA cùng phiên, không gọi là hai lượt kiểm độc lập. Hai K2 L1/BD và L2/DC được MH hỗ trợ theo nguồn đã khai báo trong review_provenance.md, không ghi thành Duy hoặc Cường trực tiếp kiểm trên máy riêng.
 
-Hành động cải thiện của NA: quét7 camera của từng frame, xác minh vật bị che bằng camera thay vì bật thuộc tính chỉ theo giao tia; đối chiếu cụm điểm của hộp mới ở view thứ hai; tách nền sát vật với nền sân/đường khác cao độ. Ở T L1 có2 cờ nền đã giải trình4098/4102, hộp4679 camera-only và2 ca chờ4107/4130. K1 DC đã đóng4107 và ca người lái xe sau lan can s04f13;4130 còn chờ. Việc giảm11 cờ ở T không chứng minh giảm11 lỗi nguồnT sau kiểm chéo hoặc accuracy tăng.
+Hành động NA đã áp dụng: quét 7 camera của từng frame; xác minh che khuất thay vì bật thuộc tính chỉ theo giao tia; chiếu cụm điểm hộp mới sang view thứ hai; đo nền sát vật và tách sân cao với đường thấp. K1 DC đã xử lý 4107 và ca Cyclist sau lan can s04f13. Hộp mới 4879 có 67 điểm trong thể tích khi NA đếm lại; audit DC ghi 61 điểm theo ROI của bạn, giữ nguyên lời ghi nguồn. Ca nền 4130 còn chờ.
 
-Sau nhận K1 của DC, NA đối chiếu cam05/cam06 và cụm điểm hộp mới:67 điểm trong hộp, đáy cách nền ước tính0.016m. Số67 là phép đếm lại của NA, không thay số61 DC ghi trong audit theo ROI của bạn. Đã bật occluded4107 và thêm Cyclist ID server4879 trên task47, đọc lại API và xuất K1 thật102 hộp;101 hộp gốc chỉ4107 đổi thuộc tính. Bản K1 DC ban đầu có ID tạm `DC-r2-L1-1` được giữ trong lịch sử Git/bản sao local; `id_maps/r2_L1_K1.csv` nối sang4879. T101 hộp giữ nguyên. Đây là áp sửa K1 được bàn giao, không làm thay lượt K2 của BD.
+L1 T đổi 94→101 hộp giữa hai vòng, tăng 7 hộp (7.45%); mẫu số cả nhóm đổi 94→101, 130→127, 65→68, 60→60. Vòng 2 đổi K1/K2, giữ tác giả/frame, nên so sánh phải nêu thay đổi mẫu số và đầu vào. Guideline v1 áp dụng 5 CR đã duyệt theo xác nhận Labcoach do NA thông báo; duyệt quy tắc không tự đóng ca nhãn chờ.
 
-## Thay đổi mẫu số, vai và quy tắc
+## Ba kết luận có số
 
-L1 T vòng 1 có94 hộp, K2 vòng 1 và T vòng 2 có101: tăng7 hộp, khoảng7.45%. Số hộp T của cả nhóm đổi lần lượt94→101,130→127,65→68,60→60; phải dùng mẫu số thực từng vòng. Vòng2 giữ tác giả nhưng đổi K1/K2 theo `schedule_r2.csv`; không so số lỗi người kiểm giữa hai vòng như thể cùng đầu vào.
+1. NA tự sửa 11 thuộc tính trước bàn giao T; cờ L1 giảm 16→5 (68.75%). Sau kiểm chéo, audit ghi 0 lỗi nguồn T/101 hộp, mức đạt mục tiêu audit của NA là 100%; đây không phải accuracy hoặc điểm Coach đã chấm.
+2. Cổng QC vòng 2 có 21 cờ trên 8 đầu vào T/K1, khớp 1/3 lỗi audit so được: recall=33.33%, precision tối thiểu=1/21=4.76%. Có 9 dòng E5 ngoài mẫu do chưa có ID hộp, gồm lặp lại cùng vật ở các lượt; không phải 9 vật thiếu khác nhau.
+3. Đủ 12/12 snapshot, 357 hộp cuối (354 trong 50 m); QC ghi 64 hộp mẫu và quét 9 frame. L4 vẫn có 4 E5 trên 3 frame, gồm 1 ca nặng, nên quyết định lô là Rework dù chỉ số nguồn T của NA đã đạt mục tiêu.
 
-Guideline v1 áp dụng5 CR có trạng thái `da_duyet`, nguồn phê duyệt là Labcoach theo xác nhận của NA trong phiên làm việc. CR-01/04 yêu cầu ghi rõ nền, số điểm và bất định chiều sâu; phê duyệt quy tắc không tự đóng các ca nhãn chờ phân xử. Snapshot vòng 1 giữ nguyên để đối chiếu.
+## Trạng thái bàn giao
 
-## Ba kết luận từ số liệu hiện có
-
-1. NA đã tự sửa11 thuộc tính trước bàn giao T; cờ L1 giảm16 xuống5, tương đương68.75% số cờ ban đầu. K1 DC sau đó ghi2 lỗi nguồnPL, không cộng vào lỗi doNA tạo; tỷ lệ sau vòng 2 chưa chốt vì chờ K2 BD và audit tương ứng.
-2. K1 L3 xuất68 hộp, trong đó67 hộp trong 50 m;0 dòng lỗi chắc chắn mới không đồng nghĩa0 lỗi còn tồn tại. Hai cờ E8 và ca LOW_VISIBILITY vẫn có giải trình riêng, chờ K2 độc lập.
-3. K2 L4 còn4 E5 chưa sửa trên3 frame: một ca được audit ghi nang và3 ca chinh. Không thể kết luận Release. Toàn nhóm hiện có8/12 snapshot vòng 2; chưa đủ khóa4 bản K2 cho QC5.
-
-## Việc cần cập nhật khi nhận đủ dữ liệu
-
-DC gom audit vòng 2 đúng lịch/ID đầu vào; BD chạy `audit_report.py` và `script_eval.py` trên T/K1 trước sửa. Sau đó NA cập nhật cột kết quả/tỷ lệ đạt mục tiêu và chuyển số chốt cho MH. QC5, Gold và PDF trình bày do MH chủ trì, dùng cùng bộ K2 đã khóa. Chưa có số Gold để tính F1 hoặc kết luận độ đúng hình học.
+Đã có audit tổng, số đo script hai vòng, bộ K2 khóa, phiếu QC và PDF 5 slide. Bốn E5 L4 và ba ca gate 4130/4876/4241 vẫn chờ xử lý; ca LOW_VISIBILITY L3/4694 được giữ trong pending_r2_L3_K1_NA.csv. Gold chưa có bảng Coach công bố. NA đã thông báo nộp LMS; Exit Ticket mới có bản local, chưa có xác nhận nộp riêng. Không đổi các trạng thái này thành hoàn tất chỉ vì checkpoint cấu trúc đã đạt.

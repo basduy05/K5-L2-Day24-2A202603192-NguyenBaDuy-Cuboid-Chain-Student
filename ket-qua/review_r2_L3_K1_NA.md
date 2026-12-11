@@ -21,3 +21,7 @@ Xuất `r2_L3_K1.csv` từ dữ liệu server task54 đã đọc lại: 68 hộp
 4440 ở s04f31 vẫn là LOW_VISIBILITY: vật sau cây/hàng rào, 30 điểm, yaw197 độ; chưa xác minh đủ đầu/đuôi hoặc hộp ma. 4502 nằm ngoài 50 m. Các ca này ghi riêng trong pending_r2_L3_K1_NA.csv, không tự xóa/xoay. Phê duyệt CR không tự phân xử các ca nhãn này.
 
 MH nhận bản K1 mới để kiểm K2; luot=3, box_id theo r2_L3_K1.csv. Chưa tạo snapshot K2 trong lượt này.
+
+## Đồng bộ hồ sơ ngày11/12/2026
+
+MH đã kiểm/xuất r2_L3_K2.csv với68 hộp, audit chỉ tiêu đề; dữ liệu nhãn giữ nguyên K1. Các ca quan sát riêng trong pending_r2_L3_K1_NA.csv không tự được coi là đã phân xử.

@@ -26,8 +26,8 @@ Tổng toàn lô: **357 hộp** (trong đó **354 hộp** trong bán kính ngang
 - **Tổng mẫu đã kiểm:** **64 cuboid duy nhất** trong $d \le 50\text{ m}$ (đạt hạn ngạch $\ge 60$ toàn nhóm và `16` hộp/phần việc $\ge 10$).
 - **Phân bố lớp trong mẫu:** `Car: 40`, `Cyclist: 17`, `Pedestrian: 4`, `Truck: 2`, `Bus: 1` (đủ cả 5 lớp có trong lô).
 - **Phân bố khoảng cách:** `42` hộp trong $d \le 30\text{ m}$ và `22` hộp trong $30 < d \le 50\text{ m}$.
-- **Frame bẫy do Coach chỉ định:** Coach không chỉ định frame bẫy riêng trong phiên này; nhóm ghi rõ tình trạng này thay vì tự gán frame bất kỳ làm frame bẫy của Coach.
-- **Kết quả mẫu cuboid:** `64/64` đạt (`0` lỗi nặng, `0` lỗi chính, `0` lỗi nhẹ trong 64 hộp mẫu; các cờ `checks.py` còn lại trên toàn lô đều đã được đối chiếu camera và giải trình theo `CR-01`/`CR-04`/`R-SEQ04-06`).
+- **Frame bẫy do Coach chỉ định:** Coach không chỉ định frame bẫy riêng trong phiên này; nhóm ghi rõ tình trạng này thay vì tự gán frame bất kỳ làm frame bẫy của Coach. Hạn ngạch≥6 hộp thuộc frame khó do Coach chỉ định chưa được xác nhận; chưa có bằng chứng được miễn hạn ngạch.
+- **Kết quả mẫu cuboid:** `64/64` đạt (`0` lỗi nặng, `0` lỗi chính, `0` lỗi nhẹ trong 64 hộp mẫu; mẫu không bao gồm ba ca gate còn chờ 4130/4876/4241. Toàn lô còn10 cờ:5 giữ có giải trình,2 chưa xác minh thành lỗi và 3 chờ phân xử; không suy rộng64/64 thành toàn lô đạt).
 
 ---
 
@@ -47,3 +47,5 @@ Tổng toàn lô: **357 hộp** (trong đó **354 hộp** trong bán kính ngang
 1. Theo luật quyết định của [Phiếu QC 5](../docs/qc5.html) và [RULES.md](../RULES.md): **chỉ cần $\ge 1$ lỗi `E5` mức `nang` đã xác minh** trong lượt quét frame là bắt buộc kết luận **`Rework`**, dù mẫu 64 cuboid đạt 100%.
 2. Ca `QF-07` (`s04f54`, `Pedestrian` trong $d \le 30\text{ m}$) đã được xác minh có người thật trên `cam08/cam09` nhưng chưa có cuboid trong `r2_L4_K2.csv` (cộng thêm 3 ca `E5` mức `chinh` ở `s04f56`/`s04f59` và 3 ca chờ phân xử nền/che khuất `4130`, `4876`, `4241`).
 3. **Hành động Rework đề xuất:** Xin Coach phân xử quy tắc định vị 3D cho 4 ca Pedestrian ở `L4` (`s04f54`, `s04f56`, `s04f59`) và 3 ca chờ (`4130`, `4876`, `4241`), bổ sung hộp `Pedestrian` trên `L4` rồi quét lại QC 5 trước khi chuyển sang `Release`.
+
+**Ca quan sát riêng:** L3/s04f31, ID local4694 (nguồn4440) còn LOW_VISIBILITY theo pending_r2_L3_K1_NA.csv; chưa đủ căn cứ kết luận đầu/đuôi hoặc hộp ma. Đây là ca riêng ngoài3 cờ gate chờ, không tự đóng khi không có cờ script.

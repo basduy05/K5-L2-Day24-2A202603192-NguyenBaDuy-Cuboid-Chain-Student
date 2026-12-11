@@ -1,24 +1,15 @@
 {
-  "base_commit": "c8f2bab17140e55cd5ce9b1c6cafc8917a8eb504",
+  "schema_version": 2,
+  "base_commit": "7fb8a37f3fecd83343692198d313963777cacccf",
   "snapshot_stats": {
+    "r0_L1.csv": {
+      "total": 91,
+      "within_50m": 91,
+      "frames": 6
+    },
     "r1_L1_T.csv": {
       "total": 94,
       "within_50m": 94,
-      "frames": 6
-    },
-    "r1_L2_T.csv": {
-      "total": 130,
-      "within_50m": 130,
-      "frames": 6
-    },
-    "r1_L3_T.csv": {
-      "total": 65,
-      "within_50m": 64,
-      "frames": 6
-    },
-    "r1_L4_T.csv": {
-      "total": 60,
-      "within_50m": 58,
       "frames": 6
     },
     "r1_L1_K2.csv": {
@@ -36,9 +27,54 @@
       "within_50m": 102,
       "frames": 6
     },
+    "r2_L1_K2.csv": {
+      "total": 102,
+      "within_50m": 102,
+      "frames": 6
+    },
+    "r0_L2.csv": {
+      "total": 141,
+      "within_50m": 141,
+      "frames": 6
+    },
+    "r1_L2_T.csv": {
+      "total": 130,
+      "within_50m": 130,
+      "frames": 6
+    },
+    "r1_L2_K2.csv": {
+      "total": 127,
+      "within_50m": 127,
+      "frames": 6
+    },
     "r2_L2_T.csv": {
       "total": 127,
       "within_50m": 127,
+      "frames": 6
+    },
+    "r2_L2_K1.csv": {
+      "total": 127,
+      "within_50m": 127,
+      "frames": 6
+    },
+    "r2_L2_K2.csv": {
+      "total": 127,
+      "within_50m": 127,
+      "frames": 6
+    },
+    "r0_L3.csv": {
+      "total": 69,
+      "within_50m": 69,
+      "frames": 6
+    },
+    "r1_L3_T.csv": {
+      "total": 65,
+      "within_50m": 64,
+      "frames": 6
+    },
+    "r1_L3_K2.csv": {
+      "total": 66,
+      "within_50m": 65,
       "frames": 6
     },
     "r2_L3_T.csv": {
@@ -49,6 +85,26 @@
     "r2_L3_K1.csv": {
       "total": 68,
       "within_50m": 67,
+      "frames": 6
+    },
+    "r2_L3_K2.csv": {
+      "total": 68,
+      "within_50m": 67,
+      "frames": 6
+    },
+    "r0_L4.csv": {
+      "total": 113,
+      "within_50m": 113,
+      "frames": 6
+    },
+    "r1_L4_T.csv": {
+      "total": 60,
+      "within_50m": 58,
+      "frames": 6
+    },
+    "r1_L4_K2.csv": {
+      "total": 60,
+      "within_50m": 58,
       "frames": 6
     },
     "r2_L4_T.csv": {
@@ -67,74 +123,624 @@
       "frames": 6
     }
   },
-  "r1_source_T_errors": {
-    "NA": 7,
-    "BD": 2,
-    "DC": 4,
-    "MH": 3
+  "missing_round2_snapshots": [],
+  "author_metrics": {
+    "NA": {
+      "errors_r1": 7,
+      "boxes_r1": 94,
+      "errors_r2": 0,
+      "boxes_r2": 101,
+      "rate_r1": 0.7446808510638298,
+      "rate_r2": 0.0,
+      "goal": 0.4,
+      "achievement": 1.0,
+      "goal_status": "recorded_before_NA_T"
+    },
+    "BD": {
+      "errors_r1": 2,
+      "boxes_r1": 130,
+      "errors_r2": 0,
+      "boxes_r2": 127,
+      "rate_r1": 0.15384615384615385,
+      "rate_r2": 0.0,
+      "goal": 0.1,
+      "achievement": 1.0,
+      "goal_status": "proposal_in_member_report_v0_not_independently_confirmed"
+    },
+    "DC": {
+      "errors_r1": 4,
+      "boxes_r1": 65,
+      "errors_r2": 0,
+      "boxes_r2": 68,
+      "rate_r1": 0.6153846153846154,
+      "rate_r2": 0.0,
+      "goal": 0.3,
+      "achievement": 1.0,
+      "goal_status": "proposal_in_member_report_v0_not_independently_confirmed"
+    },
+    "MH": {
+      "errors_r1": 3,
+      "boxes_r1": 60,
+      "errors_r2": 0,
+      "boxes_r2": 60,
+      "rate_r1": 0.5,
+      "rate_r2": 0.0,
+      "goal": 0.2,
+      "achievement": 1.0,
+      "goal_status": "proposal_in_member_report_v0_not_independently_confirmed"
+    }
   },
-  "NA_author_occluded_edits": [
-    "4092",
-    "4169",
-    "4103",
-    "4109",
-    "4112",
-    "4117",
-    "4126",
-    "4132",
-    "4137",
-    "4146",
-    "4155"
-  ],
-  "NA_round2_audits": {
-    "ket-qua/audit_r2_L1_K1_DC.csv": {
+  "round2_author_error_rate": 0.0,
+  "round2_goal_achievement": 1.0,
+  "goal_result_is_audit_based_not_QC_release": true,
+  "round2_audits": {
+    "audit_r2_L1_K1_DC.csv": {
       "rows": 2,
       "fixed": 2
     },
-    "ket-qua/audit_r2_L3_K1_NA.csv": {
+    "audit_r2_L1_K2_BD.csv": {
       "rows": 0,
       "fixed": 0
     },
-    "ket-qua/audit_r2_L4_K2_NA.csv": {
+    "audit_r2_L2_K1_MH.csv": {
+      "rows": 2,
+      "fixed": 2
+    },
+    "audit_r2_L2_K2_DC.csv": {
+      "rows": 0,
+      "fixed": 0
+    },
+    "audit_r2_L3_K1_NA.csv": {
+      "rows": 0,
+      "fixed": 0
+    },
+    "audit_r2_L3_K2_MH.csv": {
+      "rows": 0,
+      "fixed": 0
+    },
+    "audit_r2_L4_K1_BD.csv": {
+      "rows": 4,
+      "fixed": 0
+    },
+    "audit_r2_L4_K2_NA.csv": {
       "rows": 4,
       "fixed": 0
     }
   },
-  "missing_round2_snapshots": [
-    "r2_L1_K2.csv",
-    "r2_L2_K1.csv",
-    "r2_L2_K2.csv",
-    "r2_L3_K2.csv"
+  "script_metrics": {
+    "round_1": {
+      "snapshot_da_chay": [
+        "r1_L1_K1.csv",
+        "r1_L1_T.csv",
+        "r1_L2_K1.csv",
+        "r1_L2_T.csv",
+        "r1_L3_K1.csv",
+        "r1_L3_T.csv",
+        "r1_L4_K1.csv",
+        "r1_L4_T.csv"
+      ],
+      "audit_so_duoc": 112,
+      "audit_ngoai_mau": {
+        "E5": 20
+      },
+      "co": 211,
+      "khop": 43,
+      "recall": 0.384,
+      "precision_toi_thieu": 0.204,
+      "theo_ma_loi": {
+        "E1": {
+          "audit": 7,
+          "co": 0,
+          "khop": 0,
+          "recall": 0.0,
+          "precision_toi_thieu": null
+        },
+        "E2": {
+          "audit": 15,
+          "co": 32,
+          "khop": 15,
+          "recall": 1.0,
+          "precision_toi_thieu": 0.469
+        },
+        "E3": {
+          "audit": 2,
+          "co": 0,
+          "khop": 0,
+          "recall": 0.0,
+          "precision_toi_thieu": null
+        },
+        "E4": {
+          "audit": 2,
+          "co": 0,
+          "khop": 0,
+          "recall": 0.0,
+          "precision_toi_thieu": null
+        },
+        "E6": {
+          "audit": 5,
+          "co": 4,
+          "khop": 1,
+          "recall": 0.2,
+          "precision_toi_thieu": 0.25
+        },
+        "E7": {
+          "audit": 2,
+          "co": 0,
+          "khop": 0,
+          "recall": 0.0,
+          "precision_toi_thieu": null
+        },
+        "E8": {
+          "audit": 79,
+          "co": 175,
+          "khop": 27,
+          "recall": 0.342,
+          "precision_toi_thieu": 0.154
+        }
+      },
+      "theo_luat": {
+        "R_DAY": {
+          "co": 32,
+          "khop": 15,
+          "precision_toi_thieu": 0.469
+        },
+        "R_OCCLUSION": {
+          "co": 175,
+          "khop": 27,
+          "precision_toi_thieu": 0.154
+        },
+        "R_PTS": {
+          "co": 4,
+          "khop": 1,
+          "precision_toi_thieu": 0.25
+        }
+      }
+    },
+    "round_2": {
+      "snapshot_da_chay": [
+        "r2_L1_K1.csv",
+        "r2_L1_T.csv",
+        "r2_L2_K1.csv",
+        "r2_L2_T.csv",
+        "r2_L3_K1.csv",
+        "r2_L3_T.csv",
+        "r2_L4_K1.csv",
+        "r2_L4_T.csv"
+      ],
+      "audit_so_duoc": 3,
+      "audit_ngoai_mau": {
+        "E5": 9
+      },
+      "co": 21,
+      "khop": 1,
+      "recall": 0.333,
+      "precision_toi_thieu": 0.048,
+      "theo_ma_loi": {
+        "E1": {
+          "audit": 2,
+          "co": 0,
+          "khop": 0,
+          "recall": 0.0,
+          "precision_toi_thieu": null
+        },
+        "E2": {
+          "audit": 0,
+          "co": 8,
+          "khop": 0,
+          "recall": null,
+          "precision_toi_thieu": 0.0
+        },
+        "E6": {
+          "audit": 0,
+          "co": 6,
+          "khop": 0,
+          "recall": null,
+          "precision_toi_thieu": 0.0
+        },
+        "E8": {
+          "audit": 1,
+          "co": 7,
+          "khop": 1,
+          "recall": 1.0,
+          "precision_toi_thieu": 0.143
+        }
+      },
+      "theo_luat": {
+        "R_DAY": {
+          "co": 8,
+          "khop": 0,
+          "precision_toi_thieu": 0.0
+        },
+        "R_OCCLUSION": {
+          "co": 7,
+          "khop": 1,
+          "precision_toi_thieu": 0.143
+        },
+        "R_PTS": {
+          "co": 6,
+          "khop": 0,
+          "precision_toi_thieu": 0.0
+        }
+      }
+    }
+  },
+  "rule_names": [
+    "R_DAY",
+    "R_SIZE",
+    "R_PTS",
+    "R_DUPLICATE",
+    "R_YAW",
+    "R_OCCLUSION"
   ],
-  "round2_author_error_rate": null,
-  "round2_goal_achievement": null,
+  "final_flags": [
+    {
+      "lat": "L1",
+      "frame": "s04f00",
+      "box_id": "4679",
+      "ma_loi": "E6",
+      "luat": "R_PTS"
+    },
+    {
+      "lat": "L1",
+      "frame": "s04f03",
+      "box_id": "4098",
+      "ma_loi": "E2",
+      "luat": "R_DAY"
+    },
+    {
+      "lat": "L1",
+      "frame": "s04f03",
+      "box_id": "4102",
+      "ma_loi": "E2",
+      "luat": "R_DAY"
+    },
+    {
+      "lat": "L1",
+      "frame": "s04f08",
+      "box_id": "4130",
+      "ma_loi": "E2",
+      "luat": "R_DAY"
+    },
+    {
+      "lat": "L2",
+      "frame": "s04f15",
+      "box_id": "4765",
+      "ma_loi": "E6",
+      "luat": "R_PTS"
+    },
+    {
+      "lat": "L2",
+      "frame": "s04f28",
+      "box_id": "4876",
+      "ma_loi": "E8",
+      "luat": "R_OCCLUSION"
+    },
+    {
+      "lat": "L2",
+      "frame": "s04f28",
+      "box_id": "4878",
+      "ma_loi": "E6",
+      "luat": "R_PTS"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f36",
+      "box_id": "4716",
+      "ma_loi": "E8",
+      "luat": "R_OCCLUSION"
+    },
+    {
+      "lat": "L3",
+      "frame": "s04f41",
+      "box_id": "4738",
+      "ma_loi": "E8",
+      "luat": "R_OCCLUSION"
+    },
+    {
+      "lat": "L4",
+      "frame": "s04f59",
+      "box_id": "4241",
+      "ma_loi": "E2",
+      "luat": "R_DAY"
+    }
+  ],
+  "final_gate_status": {
+    "giu_co_giai_trinh": 5,
+    "cho_phan_xu": 3,
+    "chua_xac_minh_loi": 2
+  },
+  "pending_gate_cases": [
+    {
+      "round": "2",
+      "lat": "L1",
+      "stage": "K2",
+      "frame": "s04f08",
+      "box_id": "4130",
+      "ma_loi": "E2",
+      "luat": "R_DAY",
+      "xu_ly": "cho_phan_xu",
+      "ghi_chu": "CR-01: vong 0.4m lech 0.045m nhung chi co 2 diem nen, giu cho phan xu."
+    },
+    {
+      "round": "2",
+      "lat": "L2",
+      "stage": "K2",
+      "frame": "s04f28",
+      "box_id": "4876",
+      "ma_loi": "E8",
+      "luat": "R_OCCLUSION",
+      "xu_ly": "cho_phan_xu",
+      "ghi_chu": "Giu ca cho LOW_VISIBILITY dong nhat K1 MH va T BD."
+    },
+    {
+      "round": "2",
+      "lat": "L4",
+      "stage": "K2",
+      "frame": "s04f59",
+      "box_id": "4241",
+      "ma_loi": "E2",
+      "luat": "R_DAY",
+      "xu_ly": "cho_phan_xu",
+      "ghi_chu": "Vòng4m lệch0.307m; vòng1m có21điểm lệch0.266m; vòng0.4m có6điểm lệch0.076m. Nền nhạy bán kính, chưa đủ căn cứ kết luận E2; giữ hình học theo CR-01."
+    }
+  ],
+  "other_visibility_cases": [
+    {
+      "frame": "s04f31",
+      "source_id": "4440",
+      "local_id": "4694",
+      "case": "LOW_VISIBILITY",
+      "ghi_chu": "D=47.2 m, vật sau cây/hàng rào, 30 điểm, yaw197 độ. Chưa đủ căn cứ xác minh đầu/đuôi hoặc hộp ma; giữ nguyên, chuyển Coach phân xử."
+    },
+    {
+      "frame": "s04f36",
+      "source_id": "4502",
+      "local_id": "4719",
+      "case": "OUTSIDE_50M",
+      "ghi_chu": "Tâm 50.87 m, ngoài mẫu; giữ nguyên, không tính E6 chỉ vì ngoài phạm vi."
+    }
+  ],
+  "recorded_E1_fixes": {
+    "round1_audit": [
+      {
+        "lat": "L1",
+        "frame": "s04f08",
+        "box_id": "4129"
+      },
+      {
+        "lat": "L2",
+        "frame": "s04f18",
+        "box_id": "38"
+      },
+      {
+        "lat": "L2",
+        "frame": "s04f18",
+        "box_id": "40"
+      },
+      {
+        "lat": "L2",
+        "frame": "s04f26",
+        "box_id": "120"
+      },
+      {
+        "lat": "L2",
+        "frame": "s04f28",
+        "box_id": "139"
+      },
+      {
+        "lat": "L3",
+        "frame": "s04f36",
+        "box_id": "4462"
+      },
+      {
+        "lat": "L3",
+        "frame": "s04f38",
+        "box_id": "4468"
+      }
+    ],
+    "round2_audit": [
+      {
+        "lat": "L2",
+        "frame": "s04f15",
+        "box_id": "4761"
+      },
+      {
+        "lat": "L2",
+        "frame": "s04f15",
+        "box_id": "4764"
+      }
+    ],
+    "round2_L4_author": [
+      {
+        "lat": "L4",
+        "frame": "s04f56",
+        "box_id": "4228",
+        "angle_deg": 180.0
+      }
+    ],
+    "total": 10
+  },
+  "qc": {
+    "rows": 64,
+    "unique": 64,
+    "by_part": {
+      "L1": 16,
+      "L2": 16,
+      "L3": 16,
+      "L4": 16
+    },
+    "classes": {
+      "Pedestrian": 4,
+      "Car": 40,
+      "Bus": 1,
+      "Cyclist": 17,
+      "Truck": 2
+    },
+    "results": {
+      "dung": 64
+    },
+    "unique_frames": 9,
+    "findings_E5": [
+      {
+        "lat": "L4",
+        "frame": "s04f54",
+        "finding_id": "QF-07",
+        "trang_thai": "thieu_vat",
+        "class": "Pedestrian",
+        "dist_m": "<=30",
+        "ma_loi": "E5",
+        "muc": "nang",
+        "rule_id": "R-SEQ04-08",
+        "bang_chung": "NA-QC-01: cam08/cam09 thay ro nguoi ao phan quang/mu vang truoc hang rao cong truong trong d<=30m nhung chua co hop.",
+        "nguoi_kiem": "MH",
+        "nguoi_phan_xu": "Coach",
+        "ghi_chu": "E5 nang da xac minh vat that tren camera (chua chot tam 3D); kich hoat Rework theo luat QC5."
+      },
+      {
+        "lat": "L4",
+        "frame": "s04f56",
+        "finding_id": "QF-08",
+        "trang_thai": "thieu_vat",
+        "class": "Pedestrian",
+        "dist_m": "30-50",
+        "ma_loi": "E5",
+        "muc": "chinh",
+        "rule_id": "R-SEQ04-08",
+        "bang_chung": "NA-QC-02: cam08/cam09 xac nhan nguoi ao/mu vang phia sau trong 30-50m chua co hop.",
+        "nguoi_kiem": "MH",
+        "nguoi_phan_xu": "Coach",
+        "ghi_chu": "Diem ROI lan hang rao, chua chot tam 3D."
+      },
+      {
+        "lat": "L4",
+        "frame": "s04f59",
+        "finding_id": "QF-09",
+        "trang_thai": "thieu_vat",
+        "class": "Pedestrian",
+        "dist_m": "30-50",
+        "ma_loi": "E5",
+        "muc": "chinh",
+        "rule_id": "R-SEQ04-08",
+        "bang_chung": "NA-QC-03: cam03/cam01 thay cong nhan ben trai gan xe day trong 30-50m chua co hop.",
+        "nguoi_kiem": "MH",
+        "nguoi_phan_xu": "Coach",
+        "ghi_chu": "Chua tach duoc tam nguoi khoi xe day/nen."
+      },
+      {
+        "lat": "L4",
+        "frame": "s04f59",
+        "finding_id": "QF-10",
+        "trang_thai": "thieu_vat",
+        "class": "Pedestrian",
+        "dist_m": "30-50",
+        "ma_loi": "E5",
+        "muc": "chinh",
+        "rule_id": "R-SEQ04-08",
+        "bang_chung": "NA-QC-04: cam03/cam01 thay nguoi thu hai sau/ben phai xe day trong 30-50m chua co hop.",
+        "nguoi_kiem": "MH",
+        "nguoi_phan_xu": "Coach",
+        "ghi_chu": "Phan duoi bi che, chua chot tam 3D rieng."
+      }
+    ],
+    "decision": "Rework",
+    "coach_hard_frame_quota_verified": false
+  },
+  "costs_r1": {
+    "L1": {
+      "initial": 91,
+      "final": 101,
+      "kept": 50,
+      "edited": 27,
+      "deleted": 14,
+      "added": 24,
+      "cost": 41.7,
+      "saving": 0.5871287128712871
+    },
+    "L2": {
+      "initial": 141,
+      "final": 127,
+      "kept": 99,
+      "edited": 22,
+      "deleted": 20,
+      "added": 6,
+      "cost": 23.0,
+      "saving": 0.8188976377952756
+    },
+    "L3": {
+      "initial": 69,
+      "final": 66,
+      "kept": 47,
+      "edited": 11,
+      "deleted": 11,
+      "added": 8,
+      "cost": 16.8,
+      "saving": 0.7454545454545454
+    },
+    "L4": {
+      "initial": 113,
+      "final": 60,
+      "kept": 44,
+      "edited": 7,
+      "deleted": 62,
+      "added": 9,
+      "cost": 31.1,
+      "saving": 0.4816666666666667
+    }
+  },
   "coach_hard_frames_provided": false,
   "gold_scores_provided": false,
   "lms_submission": "NA reported already submitted; no LMS receipt inspected",
+  "exit_ticket_submission_confirmed": false,
   "sha256": {
+    "ket-qua/snapshots/r0_L1.csv": "93c0096a49f6a196080e2c70f1a5fbd5448ad21cdd5ae8b72f8501c97511f615",
     "ket-qua/snapshots/r1_L1_T.csv": "46d90bae01eed9c69ff4f86532dd65286d4b19377ee8ac3cee1610e674b7708a",
-    "ket-qua/snapshots/r1_L2_T.csv": "f136ecb8e97c01c211622214cab97238a7f2e20c9000c4cfe7a6eed37670a2cd",
-    "ket-qua/snapshots/r1_L3_T.csv": "f426871b711660d06decfab64a37166f4e3d0d4f3900e34f35684f3acddd2952",
-    "ket-qua/snapshots/r1_L4_T.csv": "e61d9f78ad088ce263d25a85ee7b36286c7f91a563af218718bc669019f6466c",
     "ket-qua/snapshots/r1_L1_K2.csv": "7eea511f37014b060d1f152bd471760a318b01b7c98b3ceac0e75b6e8492fd15",
     "ket-qua/snapshots/r2_L1_T.csv": "3158c198324088764e45a7d6e35f15c934204f87f71cb06f823dc026f1cdbf74",
     "ket-qua/snapshots/r2_L1_K1.csv": "370ec136fb00c87792749b170df485fbf0b846a66c91d082a9f98a6812826895",
+    "ket-qua/snapshots/r2_L1_K2.csv": "370ec136fb00c87792749b170df485fbf0b846a66c91d082a9f98a6812826895",
+    "ket-qua/snapshots/r0_L2.csv": "66900487e983d62fb96f55f1c8f74f4bffdbb22bad60ead97e97ed212a6d3b10",
+    "ket-qua/snapshots/r1_L2_T.csv": "f136ecb8e97c01c211622214cab97238a7f2e20c9000c4cfe7a6eed37670a2cd",
+    "ket-qua/snapshots/r1_L2_K2.csv": "eb59b6701ae143b7823546518633f1dea083b93a4b9aa4a3e6567923a6cb5793",
     "ket-qua/snapshots/r2_L2_T.csv": "05a98661dffe855c623960604ff11795d07d0a528c82d4f766f0425e28720b40",
+    "ket-qua/snapshots/r2_L2_K1.csv": "1a8674bedd427690b950d0e68777391311280cc8e8be44215359505a5fc1ff55",
+    "ket-qua/snapshots/r2_L2_K2.csv": "1a8674bedd427690b950d0e68777391311280cc8e8be44215359505a5fc1ff55",
+    "ket-qua/snapshots/r0_L3.csv": "9e079bc9347484299fd8267d8ac4226409d28e3017ab2609423039cec52974be",
+    "ket-qua/snapshots/r1_L3_T.csv": "f426871b711660d06decfab64a37166f4e3d0d4f3900e34f35684f3acddd2952",
+    "ket-qua/snapshots/r1_L3_K2.csv": "6ab6fa15b6517be398a02fae2a245d89d0b22a8efe42a1b2b3978fc2e1dd603c",
     "ket-qua/snapshots/r2_L3_T.csv": "257e71747f74a35ccb5da289ea586d7b828a75e129cd60638995b4591640b04a",
     "ket-qua/snapshots/r2_L3_K1.csv": "f0c795bce3b0b0975a2ad02efd2477215736c131ec7a5741b7349988c94b5283",
+    "ket-qua/snapshots/r2_L3_K2.csv": "f0c795bce3b0b0975a2ad02efd2477215736c131ec7a5741b7349988c94b5283",
+    "ket-qua/snapshots/r0_L4.csv": "9978b10fb32391f0d9e4dc10edd41ac66362c40e6422510eca9c2bf7b82448aa",
+    "ket-qua/snapshots/r1_L4_T.csv": "e61d9f78ad088ce263d25a85ee7b36286c7f91a563af218718bc669019f6466c",
+    "ket-qua/snapshots/r1_L4_K2.csv": "4f9b84e70f1d4b529959ccf1089a49ba646ee884b93fceacad62ab80d3625fab",
     "ket-qua/snapshots/r2_L4_T.csv": "9ef4275acf06bef2bffe4a662fce8754e83eac973c2d64b11151cb77b4a8a50a",
     "ket-qua/snapshots/r2_L4_K1.csv": "bd086cce8abd168c4a288864588b294aef514e67c9227d9b6a282a3982919743",
     "ket-qua/snapshots/r2_L4_K2.csv": "bd086cce8abd168c4a288864588b294aef514e67c9227d9b6a282a3982919743",
+    "ket-qua/audit_report_r1.json": "b4210a3d508438e5161f0f17a15c4eaa7c1ed59bb869d14590304024bb991d00",
+    "ket-qua/audit_report_r2.json": "e25b0f681a678fcbd328934a15c54273d3768a0ba46819d7319357a843fcfe3f",
+    "ket-qua/audit_log_r1.csv": "3844902409553cd25ed80fb645834da9f10c2cdf690a9c0ed775190a74cb7d19",
+    "ket-qua/audit_log_r2.csv": "7782473dd14a67f573f785fb02ebaedb657c74853f992b038eee41ea66659fbc",
+    "ket-qua/audit_r2_L1_K1_DC.csv": "b86669ac891ee54c6b3f27bee20b93647561461315a73298c98daf507ba4ccd6",
+    "ket-qua/audit_r2_L1_K2_BD.csv": "42858996515a54953120294c553323523afdcb0ec0e8c95ac2cb24f512af8ef4",
+    "ket-qua/audit_r2_L2_K1_MH.csv": "83275e9c2c6b1ecb41de8d09e51ac235e95fdadda7eeb9430d6340c1d40bc63f",
+    "ket-qua/audit_r2_L2_K2_DC.csv": "42858996515a54953120294c553323523afdcb0ec0e8c95ac2cb24f512af8ef4",
+    "ket-qua/audit_r2_L3_K1_NA.csv": "2775ff6c687fb680cbb1cf961c8d8522b51926d423846c2d2d671f90d5de16d9",
+    "ket-qua/audit_r2_L3_K2_MH.csv": "42858996515a54953120294c553323523afdcb0ec0e8c95ac2cb24f512af8ef4",
+    "ket-qua/audit_r2_L4_K1_BD.csv": "e5fd2815a286522ec7caef0ee3e59763ae0e0e4813de51ab7ce370b9e9359164",
+    "ket-qua/audit_r2_L4_K2_NA.csv": "a266dc7ec3eb97210dfdb03b7077b9725157053c267c4c40c67968ba839749be",
+    "ket-qua/script_eval_r1.json": "24ee4f812d33bedc5f1966cba0103362c8a40be495ece4c57ea5d3d654e54b46",
+    "ket-qua/script_eval_r2.json": "5ebd9372c9e8badda2f3e30b0e462d3ac5fd1359f87e384e9ec04a6c71d0f73e",
+    "ket-qua/gate_r2_L1_K2_BD.csv": "a2ac37688087351122845cc1789764167656d3fd8e547eef285fd8aa19868046",
+    "ket-qua/gate_r2_L2_K2_DC.csv": "2b338ee3bbd164507c00d19e15d90821f7a34fd703b0c8015dc6664bc91af6de",
+    "ket-qua/gate_r2_L3_K2_MH.csv": "bffc76db4f594667527a5c70241409ac102a025d4d2eaa7aad774e5aa932ecac",
+    "ket-qua/gate_r2_L4_K2_NA.csv": "11da26966a243b3ea679f6d7a3f428f78d2bab42c127d9b1bf2b1b65e870e5a9",
     "ket-qua/guideline_v1.md": "f309ae95fe72c28f4d7d0d23e88a869fa96bfb3f1cdad13e0875024cda2369b0",
     "ket-qua/cr_form.csv": "454447eda7b7fa12fff351f05394487334a1e58fc65482cb410bf2c6c3c9e75b",
-    "ket-qua/audit_report_r1.json": "b4210a3d508438e5161f0f17a15c4eaa7c1ed59bb869d14590304024bb991d00",
+    "ket-qua/qc5.csv": "763e55386c3c56ce4c03ff427bbc7bd337cd1120e2dbc48dcd2364aa37339d73",
+    "ket-qua/qc5-frames.csv": "4f8e544ca1abb478881bb4cf2ec3a98f827cdadcb50d89bc09080f4053074689",
+    "ket-qua/decision.md": "c59f0a55c4224ec4cb3b6f2b8704e229c8dc448a21529721abb46c81cc6bb559",
+    "ket-qua/checks.py": "d5604becb88e7c989cd26fa90727180d64fecfa155200647d871552551a96b0d",
     "ket-qua/member_report_v0.md": "46124a4a310f203ff7b3854125674ed1802362f1c364ec1844dac56d096f4626",
-    "ket-qua/gate_r2_L1_T_NA.csv": "065016ac20f5d1265a21a26b6e9c7d88e1ae50ea1403fce2ae125e22171a0a13",
-    "ket-qua/gate_r2_L3_K1_NA.csv": "68fd3350ca8e7de56865f6fd02fcf93795d6a2c58ecc0edbd4c5ddcc8db5d58f",
-    "ket-qua/gate_r2_L4_K2_NA.csv": "11da26966a243b3ea679f6d7a3f428f78d2bab42c127d9b1bf2b1b65e870e5a9",
-    "ket-qua/audit_r2_L3_K1_NA.csv": "2775ff6c687fb680cbb1cf961c8d8522b51926d423846c2d2d671f90d5de16d9",
-    "ket-qua/audit_r2_L4_K2_NA.csv": "a266dc7ec3eb97210dfdb03b7077b9725157053c267c4c40c67968ba839749be",
-    "ket-qua/audit_r2_L1_K1_DC.csv": "b86669ac891ee54c6b3f27bee20b93647561461315a73298c98daf507ba4ccd6",
-    "ket-qua/id_maps/r2_L1_K1.csv": "ada2c2456efa942a628efe4e02e9bc45799e1ca4ffec9e7a58e6db201e086ce5"
+    "ket-qua/pending_r2_L3_K1_NA.csv": "c2f2b071eb9429543434052da8d231977ac8f3ca7e24338de70c642043d5bea1"
   }
 }

@@ -33,7 +33,7 @@ Audit MH ở L3/4468/E8 được đối chiếu r0 p2 và sửa nguồn T thành
 
 ## Trạng thái tại thời điểm chốt vòng 1
 
-Đã bổ sung kiểm K2 L4 hỗ trợ vai BD theo yêu cầu NA, lưu task48 và xuất snapshot mới; chi tiết trong [báo cáo K2](review_r1_L4_K2_BD.md). Không coi đây là xác nhận Duy trực tiếp kiểm hoặc task trên máy MH đã sửa. Bốn E5 cuối vòng còn chờ phân xử. Coach chưa duyệt CR; cr_form.csv hiện có 5 đề xuất chờ duyệt. Theo yêu cầu NA, chưa đưa guideline_v1.md vào hồ sơ chính thức. Chưa thực hiện Vòng2, QC5 hoặc kết luận đủ bài cuối buổi.
+Đã bổ sung kiểm K2 L4 hỗ trợ vai BD theo yêu cầu NA, lưu task48 và xuất snapshot mới; chi tiết trong [báo cáo K2](review_r1_L4_K2_BD.md). Không coi đây là xác nhận Duy trực tiếp kiểm hoặc task trên máy MH đã sửa. Bốn E5 cuối vòng còn chờ phân xử. Coach chưa duyệt CR; cr_form.csv hiện có 5 đề xuất chờ duyệt. Theo yêu cầu NA, chưa đưa guideline_v1.md vào hồ sơ chính thức. Chưa thực hiện Vòng2, QC 5 hoặc kết luận đủ bài cuối buổi.
 
 ## Cập nhật vòng 2 — ngày 11/12/2026
 
@@ -43,14 +43,14 @@ Sau mốc vòng 1 ở trên, NA đã thông báo Labcoach xác nhận CR-01..05.
 | --- | --- | --- | --- |
 | r2_L1_T.csv | r1_L1_K2.csv,101 hộp | Task47/job47 local NA | 101 hộp, chỉ sửa11 occluded; giữ ID và hình học. |
 | r2_L1_K1.csv | K1 DC từ ede6599,102 hộp, hộp mới ID tạm DC-r2-L1-1 | Task47/job47 local NA | Áp2 sửa DC bàn giao, xuất102 hộp; ID mới4879, map id_maps/r2_L1_K1.csv. Giữ bản nhận trong Git/local; T không đổi, chưa làm K2 BD. |
-| r2_L3_K1.csv | r2_L3_T.csv,68 hộp, ID task35 DC | Task54 local NA | Đồng bộ2 hộp mới của tác giả trước kiểm; snapshot68 hộp giữ lớp/hình học/occluded củaT; ánh xạ id_maps/r2_L3_K1.csv. Audit K1 chỉ có tiêu đề vì chưa có lỗi mới chắc chắn. |
+| r2_L3_K1.csv | r2_L3_T.csv,68 hộp, ID task35 DC | Task54 local NA | Đồng bộ 2 hộp mới của tác giả trước kiểm; snapshot68 hộp giữ lớp/hình học/occluded củaT; ánh xạ id_maps/r2_L3_K1.csv. Audit K1 chỉ có tiêu đề vì chưa có lỗi mới chắc chắn. |
 | r2_L4_K1.csv | r2_L4_T.csv,60 hộp của MH | Task48/job48 local NA, hỗ trợ vaiBD | Đồng bộ yaw4228 của tác giả trước kiểm; không sửa nhãn trong K1, ghi4 E5 còn chờ. |
-| r2_L4_K2.csv | r2_L4_K1.csv,60 hộp | Task48/job48 local NA | 60 hộp, không sửa nhãn; cùng4 E5 còn chờ và1 cờ nền chưa phân xử. |
+| r2_L4_K2.csv | r2_L4_K1.csv,60 hộp | Task48/job48 local NA | 60 hộp, không sửa nhãn; cùng4 E5 còn chờ và 1 cờ nền chưa phân xử. |
 | r2_L2_T.csv | r1_L2_K2.csv,127 hộp | Task55/job55 local NA, hỗ trợ vaiBD | Bản sao riêng,32 occluded đã sửa; giữ lớp/hình học; id_maps/r2_L2_T.csv nối cả ID nguồn DC-moi-1 với ID server thật. |
 
 L4 K1/BD và K2/NA được hỗ trợ trong cùng phiên, không coi là hai lượt kiểm độc lập của hai người. K2 L1 để BD tự thực hiện khi có K1 DC theo yêu cầu mới nhất của NA. Không sửa task trên máy DC/MH/BD hoặc tạo bản K2 còn thiếu bằng đổi tên tệp. Bốn E5 và các ca LOW_VISIBILITY chưa tự đóng khi guideline được duyệt.
 
-Phần NA chuẩn bị cho bước cuối: member_report_v1.md, na_report_evidence.json, qc_notes_NA.md và handoff_NA_to_MH.md. Chưa khóa đủ4 K2 để QC5, chưa có số Gold và chưa có kết luận Release. NA đã thông báo nộp bài trên LMS; đây là ghi nhận lời NA, chưa kiểm tra biên nhận hoặc xác nhận bản cập nhật sau đó đã được chấm.
+Phần NA chuẩn bị cho bước cuối: member_report_v1.md, na_report_evidence.json, qc_notes_NA.md và handoff_NA_to_MH.md. Chưa khóa đủ 4 K2 để QC 5, chưa có số Gold và chưa có kết luận Release. NA đã thông báo nộp bài trên LMS; đây là ghi nhận lời NA, chưa kiểm tra biên nhận hoặc xác nhận bản cập nhật sau đó đã được chấm.
 
 ## Cập nhật cuối Vòng 2 và QC 5 (11/12/2026 — phiên MH)
 
@@ -59,3 +59,7 @@ Phần NA chuẩn bị cho bước cuối: member_report_v1.md, na_report_eviden
 - **L3 K2 vòng 2 (`snapshots/r2_L3_K2.csv`, `audit_r2_L3_K2_MH.csv`, `gate_r2_L3_K2_MH.csv`):** Do `MH` thực hiện từ `r2_L3_K1.csv`; đối chiếu LiDAR và `checks.py`, 0 lỗi mới xác minh.
 - **Hỗ trợ hoàn tất L1 K2 (`r2_L1_K2.csv`, vai `BD`) và L2 K2 (`r2_L2_K2.csv`, vai `DC`):** Thực hiện trên máy `MH` sau khi cả `BD` và `DC` đồng ý để kịp khóa bộ v1 và nghiệm thu QC 5; giữ nguyên toàn bộ ID server từ đầu vào K1, đối chiếu toàn bộ cờ `checks.py` trong `gate_r2_L1_K2_BD.csv` và `gate_r2_L2_K2_DC.csv`. Ghi nhận minh bạch đây là lượt kiểm hỗ trợ, không mạo danh kiểm độc lập trên máy riêng.
 - **Gom `audit_log_r2.csv` và nghiệm thu QC 5 (`qc5.csv`, `qc5-frames.csv`, `decision.md`, `gold_report.md`, `present.pdf`):** Do `MH` tổng hợp trên bộ 4 snapshot `r2_L*_K2.csv` đã khóa.
+
+## Đồng bộ hồ sơ ngày11/12/2026
+
+Hồ sơ đã đủ 12/12 snapshot vòng2 và audit tổng12 dòng; bộ 4 K2 có 357 hộp,354 trong50m. QC ghi64 mẫu và 9 frame, quyết định Rework với4 E5 L4;3 ca gate và LOW_VISIBILITY L3/4694 còn chờ. Báo cáo NA đã đồng bộ số đo sau kiểm chéo, đạt mục tiêu nguồn T theo audit; chưa có điểm Coach hoặc số Gold. Các đoạn nói chưa có K2 phía trên là trạng thái ở mốc trước, không phải trạng thái hiện tại.

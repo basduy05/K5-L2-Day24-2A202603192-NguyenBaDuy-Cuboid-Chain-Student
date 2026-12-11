@@ -2,7 +2,7 @@
 
 Tài liệu này là kế hoạch chi tiết cho buổi thực hành **Day 24 · Dây chuyền cuboid (240 phút)**, bám sát `README.md`, `TEAM.md`, `ngay-24/lab-24.md`, `CHECKPOINTS.md`, `RULES.md`, `SUBMISSION.md` và `RUBRIC.md`.
 
-**Dữ liệu đã chọn theo yêu cầu Nhật Anh:** chỉ dùng `sequence_04`, 24 frame chia L1–L4, mỗi phần 6 frame. Xem [bảng phân công và lệnh upload local](ngay-24/sequence04.md). Lịch hai vòng đã tạo trong `ket-qua/schedule.csv` và `ket-qua/schedule_r2.csv`; frame list nằm trong `ket-qua/frame_lists/`. Đây là phần chuẩn bị, chưa xác nhận đã có task hoặc nhãn.
+**Dữ liệu đã chọn theo yêu cầu Nhật Anh:** chỉ dùng `sequence_04`, 24 frame chia L1–L4, mỗi phần 6 frame. Xem [bảng phân công và lệnh upload local](ngay-24/sequence04.md). Lịch hai vòng đã tạo trong `ket-qua/schedule.csv` và `ket-qua/schedule_r2.csv`; frame list nằm trong `ket-qua/frame_lists/`. Trạng thái hiện tại: đã đủ snapshot hai vòng và hồ sơ nộp theo checkpoint; QC 5 là Rework, chưa có số Gold. Xem ket-qua/member_report_v1.md và ket-qua/decision.md. Lịch dưới đây giữ làm kế hoạch ban đầu.
 
 ---
 
@@ -64,7 +64,7 @@ Cả 4 máy cùng thực hiện song song:
      ```powershell
      python scripts/session.py ket-qua/frame_lists/frames_all.txt NA BD DC MH --out ket-qua/schedule.csv
      ```
-  3. `ket-qua/session.md` đã ghi SHA256 và cách chọn dàn đều `round(i * 59 / 23)`, không dùng số ngẫu nhiên. SEED và mã nhóm của Coach chưa được cấp; chỉ cập nhật khi có thông tin thật. Seed lấy mẫu QC5 ghi riêng khi chốt kế hoạch lấy mẫu.
+  3. `ket-qua/session.md` đã ghi SHA256 và cách chọn dàn đều `round(i * 59 / 23)`, không dùng số ngẫu nhiên. SEED và mã nhóm của Coach chưa được cấp; chỉ cập nhật khi có thông tin thật. Seed lấy mẫu QC 5 ghi riêng khi chốt kế hoạch lấy mẫu.
   4. Khi có mã nhóm, điền vào `TEAM.md` và đồng bộ sang `ket-qua/TEAM.md`.
 
 - **14:10 – 14:35 · Viết Guideline v0 (`NA` chủ trì, `MH` góp ý):**

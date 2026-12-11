@@ -1,6 +1,6 @@
 # L1 — tác giả NA, vòng 2
 
-Áp dụng guideline_v1 sau khi NA thông báo Labcoach đã xác nhận CR-01..CR-05. Nguồn xác nhận là lời NA trong phiên làm việc; người duyệt ghi trong cr_form.csv. Mục tiêu NA trước lượt kiểm chéo: số lỗi nguồn T/10 hộp giảm từ 7/94×10=0.745 xuống không quá 0.40, giữ cùng định nghĩa như member_report_v0.md. Chưa tự ghi số lỗi sau kiểm bằng 0.
+Áp dụng guideline_v1 sau khi NA thông báo Labcoach đã xác nhận CR-01..CR-05. Nguồn xác nhận là lời NA trong phiên làm việc; người duyệt ghi trong cr_form.csv. Mục tiêu NA trước lượt kiểm chéo: số lỗi nguồn T/10 hộp giảm từ 7/94× 10=0.745 xuống không quá 0.40, giữ cùng định nghĩa như member_report_v0.md. Chưa tự ghi số lỗi sau kiểm bằng 0.
 
 Đầu vào là r1_L1_K2.csv, 101 hộp; kiểm lại trên task47/job47. Đã chạy 6 luật, dựng 101 bộ camera/Top/Side/Front; xem các crop của 16 cờ và quét 7 camera của đủ 6 frame. Đối chiếu các ca nền, người mũ đỏ và người từng nhầm với cột theo CR-01/02/04. Các phép kiểm này chưa phải Gold hoặc lượt kiểm độc lập của Cường.
 
@@ -25,3 +25,7 @@ Chạy lại còn 5 cờ thô: hai cờ nền đã giải trình, một cờ ít
 ## Cường kiểm K1, sau đó Duy kiểm K2
 
 Cường nhận đúng r2_L1_T.csv mới, dùng round=2, lat=L1, tac_gia=NA, nguoi_kiem=DC, luot=2 và box_id từ bản T. Sau lưu xuất r2_L1_K1.csv cùng audit có cột co_bi_script_co. Duy nhận bản K1 đó để kiểm lượt3. Bản K2 chưa được tạo trong lượt tác giả này.
+
+## Đồng bộ hồ sơ ngày11/12/2026
+
+Đã có K1 DC, NA đã áp2 sửa lên task47 và xuất102 hộp, ID mới4879. K2 L1 đã được MH hỗ trợ theo review_provenance.md, giữ nguyên dữ liệu K1. Audit tổng vòng2 ghi0 lỗi nguồn T của NA; ca 4130 còn chờ.
